@@ -36,7 +36,7 @@ export default function Navbar() {
             src="/logo-transparent.png"
             alt="Elevate Media Co."
             className={cn(
-              "h-24 w-auto object-contain transition-all duration-300",
+              "h-28 w-auto object-contain transition-all duration-300",
               isScrolled ? "" : "brightness-0 invert"
             )}
           />
