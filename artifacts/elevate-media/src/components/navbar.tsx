@@ -25,8 +25,8 @@ export default function Navbar() {
       className={cn(
         "fixed top-0 left-0 right-0 z-50 transition-all duration-300",
         isScrolled
-          ? "bg-white border-b border-slate-200 shadow-md py-3"
-          : "py-5"
+          ? "bg-white border-b border-slate-200 shadow-md py-1"
+          : "py-1"
       )}
       style={!isScrolled ? { background: "rgba(15, 23, 42, 0.85)", backdropFilter: "blur(12px)" } : {}}
     >
