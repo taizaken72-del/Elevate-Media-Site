@@ -101,12 +101,6 @@ export default function Home() {
           </motion.div>
         </div>
 
-        {/* Diagonal cut into the white section below */}
-        <div className="absolute bottom-0 left-0 w-full overflow-hidden" style={{ height: 80 }}>
-          <svg viewBox="0 0 1440 80" preserveAspectRatio="none" className="w-full h-full" xmlns="http://www.w3.org/2000/svg">
-            <polygon points="0,80 0,60 1440,0 1440,80" fill="#ffffff" />
-          </svg>
-        </div>
       </section>
 
       {/* Zero Risk Guarantee Banner */}
