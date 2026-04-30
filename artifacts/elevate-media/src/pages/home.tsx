@@ -45,21 +45,15 @@ export default function Home() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.1 }}
-            className="text-4xl md:text-6xl lg:text-7xl font-extrabold tracking-tight text-white leading-[1.1] mb-4"
+            className="font-extrabold tracking-tight leading-[1.05] mb-10"
           >
-            Websites That Help<br />
-            Service Businesses
+            <span className="block text-4xl md:text-6xl lg:text-7xl text-blue-400">
+              Websites That Help<br />Service Businesses
+            </span>
+            <span className="block text-5xl md:text-7xl lg:text-8xl text-white mt-1">
+              Get More Calls
+            </span>
           </motion.h1>
-
-          {/* Accent line */}
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.2 }}
-            className="text-5xl md:text-7xl lg:text-8xl font-extrabold text-blue-400 mb-10 leading-tight"
-          >
-            Get More Calls
-          </motion.div>
 
           {/* Subheadline */}
           <motion.p
