@@ -19,47 +19,67 @@ export default function Home() {
       <Navbar />
 
       {/* Hero Section */}
-      <section className="relative pt-32 pb-20 md:pt-48 md:pb-32 px-4 flex items-center justify-center overflow-hidden">
-        <div className="absolute inset-0 bg-slate-900 -z-10">
-          <div className="absolute inset-0 opacity-10 bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-primary via-slate-900 to-slate-900" />
+      <section className="relative pt-32 pb-24 md:pt-52 md:pb-36 px-4 flex items-center justify-center overflow-hidden min-h-[90vh]">
+        <div className="absolute inset-0 bg-slate-950 -z-10">
+          <div className="absolute inset-0 bg-[radial-gradient(ellipse_80%_60%_at_50%_100%,rgba(37,99,235,0.25),transparent)]" />
+          <div className="absolute inset-0 bg-[radial-gradient(ellipse_40%_30%_at_70%_20%,rgba(37,99,235,0.12),transparent)]" />
         </div>
-        <div className="max-w-5xl mx-auto text-center space-y-8 z-10">
-          <motion.h1 
-            initial={{ opacity: 0, y: 20 }}
+        <div className="w-full max-w-5xl mx-auto text-center z-10 space-y-8">
+          <motion.div
+            initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5 }}
-            className="text-4xl md:text-6xl lg:text-7xl font-bold tracking-tight text-white"
+            transition={{ duration: 0.6 }}
           >
-            Websites That Help Local Service Businesses <span className="text-primary">Get More Calls</span>
-          </motion.h1>
-          
-          <motion.p 
+            <p className="text-primary font-semibold tracking-widest text-sm uppercase mb-6">Elevate Media Co.</p>
+            <h1 className="text-4xl md:text-6xl lg:text-7xl font-extrabold tracking-tight text-white leading-tight">
+              Websites That Help<br />
+              Local Service Businesses
+            </h1>
+            <div className="mt-3 text-5xl md:text-7xl lg:text-8xl font-extrabold text-primary">
+              Get More Calls
+            </div>
+          </motion.div>
+
+          <motion.p
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5, delay: 0.1 }}
-            className="text-lg md:text-xl text-slate-300 max-w-3xl mx-auto leading-relaxed"
+            transition={{ duration: 0.6, delay: 0.15 }}
+            className="text-lg md:text-xl text-white/80 max-w-3xl mx-auto leading-relaxed font-medium"
           >
             We build fast, mobile-friendly websites for plumbers, electricians, rug cleaning companies, pressure washers, landscapers, cleaners, and contractors — then maintain everything for you monthly.
           </motion.p>
 
-          <motion.div 
+          <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5, delay: 0.2 }}
-            className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4"
+            transition={{ duration: 0.6, delay: 0.3 }}
+            className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-2"
           >
-            <button 
+            <button
               onClick={scrollToContact}
-              className="w-full sm:w-auto px-8 py-4 bg-primary hover:bg-primary/90 text-primary-foreground font-semibold rounded-md shadow-lg transition-all active:scale-95"
+              className="w-full sm:w-auto px-8 py-4 bg-primary hover:bg-primary/90 text-white font-bold rounded-lg shadow-lg shadow-primary/30 transition-all active:scale-95 text-lg"
             >
               Get a Free Website Preview
             </button>
-            <button 
+            <button
               onClick={scrollToPricing}
-              className="w-full sm:w-auto px-8 py-4 bg-white/10 hover:bg-white/20 text-white font-semibold rounded-md backdrop-blur-sm transition-all active:scale-95"
+              className="w-full sm:w-auto px-8 py-4 bg-white/10 hover:bg-white/20 text-white font-semibold rounded-lg border border-white/20 backdrop-blur-sm transition-all active:scale-95 text-lg"
             >
               See Pricing
             </button>
+          </motion.div>
+
+          <motion.div
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            transition={{ duration: 0.8, delay: 0.6 }}
+            className="pt-4 flex items-center justify-center gap-6 text-white/50 text-sm"
+          >
+            <span>No commitment required</span>
+            <span>·</span>
+            <span>Free preview in 24–48 hrs</span>
+            <span>·</span>
+            <span>Fast turnaround</span>
           </motion.div>
         </div>
       </section>

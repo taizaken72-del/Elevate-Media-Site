@@ -21,23 +21,27 @@ export default function Navbar() {
   };
 
   return (
-    <header 
+    <header
       className={cn(
         "fixed top-0 left-0 right-0 z-50 transition-all duration-300 border-b border-transparent",
-        isScrolled ? "bg-white/90 backdrop-blur-md border-border shadow-sm py-4" : "bg-transparent py-6"
+        isScrolled ? "bg-white/95 backdrop-blur-md border-border shadow-sm py-3" : "bg-slate-950/60 backdrop-blur-sm py-5"
       )}
     >
       <div className="max-w-6xl mx-auto px-4 flex items-center justify-between">
-        <Link href="/" className={cn("text-2xl font-extrabold tracking-tight", isScrolled ? "text-slate-900" : "text-white")}>
-          Elevate Media Co.
+        <Link href="/">
+          <img
+            src="/logo.png"
+            alt="Elevate Media Co."
+            className={cn("h-10 w-auto object-contain transition-all duration-300", isScrolled ? "brightness-100" : "brightness-0 invert")}
+          />
         </Link>
 
         {/* Desktop Nav */}
         <nav className="hidden md:flex items-center gap-8">
-          <button onClick={() => scrollTo("services")} className={cn("font-medium transition-colors hover:text-primary", isScrolled ? "text-slate-600" : "text-slate-300")}>Services</button>
-          <button onClick={() => scrollTo("pricing")} className={cn("font-medium transition-colors hover:text-primary", isScrolled ? "text-slate-600" : "text-slate-300")}>Pricing</button>
-          <button onClick={() => scrollTo("industries")} className={cn("font-medium transition-colors hover:text-primary", isScrolled ? "text-slate-600" : "text-slate-300")}>Industries</button>
-          <button 
+          <button onClick={() => scrollTo("services")} className={cn("font-medium transition-colors hover:text-primary", isScrolled ? "text-slate-600" : "text-slate-200")}>Services</button>
+          <button onClick={() => scrollTo("pricing")} className={cn("font-medium transition-colors hover:text-primary", isScrolled ? "text-slate-600" : "text-slate-200")}>Pricing</button>
+          <button onClick={() => scrollTo("industries")} className={cn("font-medium transition-colors hover:text-primary", isScrolled ? "text-slate-600" : "text-slate-200")}>Industries</button>
+          <button
             onClick={() => scrollTo("contact")}
             className="px-5 py-2.5 bg-primary hover:bg-primary/90 text-white font-semibold rounded-md shadow-sm transition-colors"
           >
@@ -46,7 +50,7 @@ export default function Navbar() {
         </nav>
 
         {/* Mobile Toggle */}
-        <button 
+        <button
           className="md:hidden p-2"
           onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
         >
@@ -64,7 +68,7 @@ export default function Navbar() {
           <button onClick={() => scrollTo("services")} className="text-left font-medium text-slate-800 py-2 border-b border-slate-100">Services</button>
           <button onClick={() => scrollTo("pricing")} className="text-left font-medium text-slate-800 py-2 border-b border-slate-100">Pricing</button>
           <button onClick={() => scrollTo("industries")} className="text-left font-medium text-slate-800 py-2 border-b border-slate-100">Industries</button>
-          <button 
+          <button
             onClick={() => scrollTo("contact")}
             className="w-full text-center px-5 py-3 mt-2 bg-primary hover:bg-primary/90 text-white font-semibold rounded-md shadow-sm"
           >
