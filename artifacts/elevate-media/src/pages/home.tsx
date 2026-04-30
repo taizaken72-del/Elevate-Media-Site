@@ -366,6 +366,76 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Testimonials */}
+      <section className="py-24 px-6 bg-slate-900 text-white">
+        <div className="max-w-5xl mx-auto">
+          <div className="text-center mb-16">
+            <h2 className="text-3xl md:text-4xl font-bold mb-4">What our clients say</h2>
+            <p className="text-slate-400 text-lg">Real businesses. Real results.</p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              className="bg-white/5 border border-white/10 rounded-2xl p-8 flex flex-col gap-6"
+            >
+              <div className="flex gap-1">
+                {[...Array(5)].map((_, i) => (
+                  <Star key={i} className="w-5 h-5 fill-yellow-400 text-yellow-400" />
+                ))}
+              </div>
+              <blockquote className="text-slate-200 text-lg leading-relaxed">
+                "Before the new site, people would find us but never call. Now we get messages and calls directly from the website every week. The whole process was super easy — they handled everything."
+              </blockquote>
+              <div className="flex items-center gap-4 pt-2 border-t border-white/10">
+                <div className="w-12 h-12 rounded-full overflow-hidden bg-slate-700 shrink-0">
+                  <img src="/portfolio-shinebros.png" alt="Shine Bros CR" className="w-full h-full object-cover object-top" />
+                </div>
+                <div>
+                  <div className="font-bold text-white">Shine Bros CR</div>
+                  <div className="text-slate-400 text-sm">Pressure Washing — Nosara, Costa Rica</div>
+                </div>
+                <a
+                  href="https://shinebroscr.info"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="ml-auto text-primary text-sm font-medium hover:underline shrink-0"
+                >
+                  shinebroscr.info →
+                </a>
+              </div>
+            </motion.div>
+
+            {/* CTA card */}
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ delay: 0.15 }}
+              className="bg-primary/10 border border-primary/30 rounded-2xl p-8 flex flex-col justify-center items-center text-center gap-6"
+            >
+              <div className="w-16 h-16 bg-primary/20 rounded-full flex items-center justify-center">
+                <Star className="w-8 h-8 text-primary" />
+              </div>
+              <div>
+                <h3 className="text-xl font-bold text-white mb-3">Your business could be next</h3>
+                <p className="text-slate-400 leading-relaxed">
+                  We're actively building websites for local service businesses. Get your free preview and see what your site could look like.
+                </p>
+              </div>
+              <button
+                onClick={scrollToContact}
+                className="px-8 py-4 bg-primary hover:bg-primary/90 text-white font-bold rounded-lg transition-all active:scale-95 w-full"
+              >
+                Get a Free Website Preview
+              </button>
+            </motion.div>
+          </div>
+        </div>
+      </section>
+
       {/* Why Choose Us */}
       <section className="py-24 px-6 bg-slate-50">
         <div className="max-w-5xl mx-auto">
