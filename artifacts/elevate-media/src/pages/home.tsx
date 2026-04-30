@@ -47,7 +47,7 @@ export default function Home() {
             transition={{ duration: 0.6, delay: 0.1 }}
             className="font-extrabold tracking-tight leading-[1.05] mb-10"
           >
-            <span className="block text-3xl md:text-4xl lg:text-5xl text-blue-400">
+            <span className="block text-4xl md:text-5xl lg:text-6xl text-blue-400">
               Websites That Help<br />Service Businesses
             </span>
             <span className="block text-5xl md:text-7xl lg:text-8xl text-white mt-1">
