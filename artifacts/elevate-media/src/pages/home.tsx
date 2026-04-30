@@ -106,54 +106,61 @@ export default function Home() {
             <span>Fast turnaround</span>
           </motion.div>
         </div>
+
+        {/* Diagonal cut into the white section below */}
+        <div className="absolute bottom-0 left-0 w-full overflow-hidden" style={{ height: 80 }}>
+          <svg viewBox="0 0 1440 80" preserveAspectRatio="none" className="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+            <polygon points="0,80 0,60 1440,0 1440,80" fill="#ffffff" />
+          </svg>
+        </div>
       </section>
 
       {/* Zero Risk Guarantee Banner */}
-      <section className="py-20 px-6" style={{ background: "linear-gradient(135deg, #0f172a 0%, #1e3a6e 50%, #0f172a 100%)" }}>
-        <div className="max-w-4xl mx-auto text-center">
-          <motion.div
-            initial={{ opacity: 0, y: 24 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            className="space-y-8"
-          >
-            <div className="inline-flex items-center gap-2 bg-primary/20 border border-primary/40 text-primary font-semibold text-sm px-5 py-2 rounded-full">
-              <CheckCircle2 className="w-4 h-4" />
-              Zero Risk Guarantee
-            </div>
+      <section className="py-24 px-6 bg-white border-b border-slate-100">
+          <div className="max-w-4xl mx-auto text-center">
+            <motion.div
+              initial={{ opacity: 0, y: 24 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              className="space-y-8"
+            >
+              <div className="inline-flex items-center gap-2 bg-primary/10 border border-primary/30 text-primary font-bold text-sm px-5 py-2 rounded-full">
+                <CheckCircle2 className="w-4 h-4" />
+                Zero Risk Guarantee
+              </div>
 
-            <h2 className="text-3xl md:text-5xl font-extrabold text-white leading-tight">
-              We build your website first.<br />
-              <span className="text-primary">You don't pay a penny until you love it.</span>
-            </h2>
+              <h2 className="text-3xl md:text-5xl font-extrabold text-slate-900 leading-tight">
+                We build your website first.<br />
+                <span className="text-primary">You don't pay a penny until you love it.</span>
+              </h2>
 
-            <p className="text-slate-300 text-lg md:text-xl max-w-2xl mx-auto leading-relaxed">
-              No upfront cost. No contract. No risk. We design your full site, show it to you, and you only pay if you're happy with what you see.
-            </p>
+              <p className="text-slate-500 text-lg md:text-xl max-w-2xl mx-auto leading-relaxed">
+                No upfront cost. No contract. No risk. We design your full site, show it to you, and you only pay if you're happy with what you see.
+              </p>
 
-            <div className="flex flex-col sm:flex-row items-center justify-center gap-6 pt-2">
-              {[
-                { icon: <CheckCircle2 className="w-5 h-5 text-primary shrink-0" />, text: "We design your site completely for free" },
-                { icon: <CheckCircle2 className="w-5 h-5 text-primary shrink-0" />, text: "You review it before committing to anything" },
-                { icon: <CheckCircle2 className="w-5 h-5 text-primary shrink-0" />, text: "Pay only when you're 100% satisfied" },
-              ].map((item, i) => (
-                <div key={i} className="flex items-center gap-2 text-slate-200 font-medium">
-                  {item.icon}
-                  <span>{item.text}</span>
-                </div>
-              ))}
-            </div>
+              <div className="flex flex-col sm:flex-row items-center justify-center gap-6 pt-2">
+                {[
+                  { icon: <CheckCircle2 className="w-5 h-5 text-primary shrink-0" />, text: "We design your site completely for free" },
+                  { icon: <CheckCircle2 className="w-5 h-5 text-primary shrink-0" />, text: "You review it before committing to anything" },
+                  { icon: <CheckCircle2 className="w-5 h-5 text-primary shrink-0" />, text: "Pay only when you're 100% satisfied" },
+                ].map((item, i) => (
+                  <div key={i} className="flex items-center gap-2 text-slate-700 font-semibold">
+                    {item.icon}
+                    <span>{item.text}</span>
+                  </div>
+                ))}
+              </div>
 
-            <div className="pt-4">
-              <button
-                onClick={scrollToContact}
-                className="px-10 py-4 bg-primary hover:bg-primary/90 text-white font-bold rounded-lg shadow-xl transition-all active:scale-95 text-lg"
-              >
-                See Your Site for Free →
-              </button>
-            </div>
-          </motion.div>
-        </div>
+              <div className="pt-4">
+                <button
+                  onClick={scrollToContact}
+                  className="px-10 py-4 bg-primary hover:bg-primary/90 text-white font-bold rounded-lg shadow-lg transition-all active:scale-95 text-lg"
+                >
+                  See Your Site for Free →
+                </button>
+              </div>
+            </motion.div>
+          </div>
       </section>
 
       {/* Problem Section */}
