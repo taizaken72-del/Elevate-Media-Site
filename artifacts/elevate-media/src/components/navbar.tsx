@@ -23,16 +23,22 @@ export default function Navbar() {
   return (
     <header
       className={cn(
-        "fixed top-0 left-0 right-0 z-50 transition-all duration-300 border-b border-transparent",
-        isScrolled ? "bg-white/95 backdrop-blur-md border-border shadow-sm py-3" : "bg-slate-950/60 backdrop-blur-sm py-5"
+        "fixed top-0 left-0 right-0 z-50 transition-all duration-300",
+        isScrolled
+          ? "bg-white border-b border-slate-200 shadow-md py-3"
+          : "py-5"
       )}
+      style={!isScrolled ? { background: "rgba(15, 23, 42, 0.85)", backdropFilter: "blur(12px)" } : {}}
     >
-      <div className="max-w-6xl mx-auto px-4 flex items-center justify-between">
+      <div className="max-w-6xl mx-auto px-6 flex items-center justify-between">
         <Link href="/">
           <img
-            src="/logo.png"
+            src="/logo-transparent.png"
             alt="Elevate Media Co."
-            className={cn("h-10 w-auto object-contain transition-all duration-300", isScrolled ? "brightness-100" : "brightness-0 invert")}
+            className={cn(
+              "h-12 w-auto object-contain transition-all duration-300",
+              isScrolled ? "" : "brightness-0 invert"
+            )}
           />
         </Link>
 

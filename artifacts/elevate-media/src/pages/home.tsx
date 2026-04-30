@@ -19,66 +19,90 @@ export default function Home() {
       <Navbar />
 
       {/* Hero Section */}
-      <section className="relative pt-32 pb-24 md:pt-52 md:pb-36 px-4 flex items-center justify-center overflow-hidden min-h-[90vh]">
-        <div className="absolute inset-0 bg-slate-950 -z-10">
-          <div className="absolute inset-0 bg-[radial-gradient(ellipse_80%_60%_at_50%_100%,rgba(37,99,235,0.25),transparent)]" />
-          <div className="absolute inset-0 bg-[radial-gradient(ellipse_40%_30%_at_70%_20%,rgba(37,99,235,0.12),transparent)]" />
+      <section
+        className="relative pt-36 pb-28 md:pt-56 md:pb-40 px-6 flex items-center justify-center overflow-hidden min-h-screen"
+        style={{ background: "linear-gradient(160deg, #0f172a 0%, #0c1740 60%, #0f172a 100%)" }}
+      >
+        {/* Blue glow accents */}
+        <div className="pointer-events-none absolute inset-0 overflow-hidden">
+          <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[900px] h-[500px] rounded-full bg-blue-600/20 blur-3xl" />
+          <div className="absolute top-1/4 right-1/4 w-[400px] h-[300px] rounded-full bg-blue-500/10 blur-3xl" />
         </div>
-        <div className="w-full max-w-5xl mx-auto text-center z-10 space-y-8">
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
+
+        <div className="relative w-full max-w-5xl mx-auto text-center">
+          {/* Eyebrow */}
+          <motion.p
+            initial={{ opacity: 0, y: 10 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6 }}
+            transition={{ duration: 0.5 }}
+            className="text-blue-400 font-semibold tracking-widest text-sm uppercase mb-8"
           >
-            <p className="text-primary font-semibold tracking-widest text-sm uppercase mb-6">Elevate Media Co.</p>
-            <h1 className="text-4xl md:text-6xl lg:text-7xl font-extrabold tracking-tight text-white leading-tight">
-              Websites That Help<br />
-              Local Service Businesses
-            </h1>
-            <div className="mt-3 text-5xl md:text-7xl lg:text-8xl font-extrabold text-primary">
-              Get More Calls
-            </div>
+            Elevate Media Co.
+          </motion.p>
+
+          {/* Main headline */}
+          <motion.h1
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6, delay: 0.1 }}
+            className="text-4xl md:text-6xl lg:text-7xl font-extrabold tracking-tight text-white leading-[1.1] mb-4"
+          >
+            Websites That Help<br />
+            Local Service Businesses
+          </motion.h1>
+
+          {/* Accent line */}
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6, delay: 0.2 }}
+            className="text-5xl md:text-7xl lg:text-8xl font-extrabold text-blue-400 mb-10 leading-tight"
+          >
+            Get More Calls
           </motion.div>
 
+          {/* Subheadline */}
           <motion.p
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.15 }}
-            className="text-lg md:text-xl text-white/80 max-w-3xl mx-auto leading-relaxed font-medium"
+            transition={{ duration: 0.6, delay: 0.3 }}
+            className="text-lg md:text-xl text-slate-200 max-w-3xl mx-auto leading-relaxed mb-10"
           >
             We build fast, mobile-friendly websites for plumbers, electricians, rug cleaning companies, pressure washers, landscapers, cleaners, and contractors — then maintain everything for you monthly.
           </motion.p>
 
+          {/* CTAs */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.3 }}
-            className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-2"
+            transition={{ duration: 0.6, delay: 0.4 }}
+            className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-10"
           >
             <button
               onClick={scrollToContact}
-              className="w-full sm:w-auto px-8 py-4 bg-primary hover:bg-primary/90 text-white font-bold rounded-lg shadow-lg shadow-primary/30 transition-all active:scale-95 text-lg"
+              className="w-full sm:w-auto px-9 py-4 bg-blue-600 hover:bg-blue-500 text-white font-bold rounded-lg shadow-xl shadow-blue-900/50 transition-all active:scale-95 text-lg"
             >
               Get a Free Website Preview
             </button>
             <button
               onClick={scrollToPricing}
-              className="w-full sm:w-auto px-8 py-4 bg-white/10 hover:bg-white/20 text-white font-semibold rounded-lg border border-white/20 backdrop-blur-sm transition-all active:scale-95 text-lg"
+              className="w-full sm:w-auto px-9 py-4 text-white font-semibold rounded-lg border border-white/25 hover:border-white/50 hover:bg-white/10 transition-all active:scale-95 text-lg"
             >
               See Pricing
             </button>
           </motion.div>
 
+          {/* Trust bar */}
           <motion.div
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 0.8, delay: 0.6 }}
-            className="pt-4 flex items-center justify-center gap-6 text-white/50 text-sm"
+            className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-slate-400 text-sm"
           >
             <span>No commitment required</span>
-            <span>·</span>
+            <span className="hidden sm:inline">·</span>
             <span>Free preview in 24–48 hrs</span>
-            <span>·</span>
+            <span className="hidden sm:inline">·</span>
             <span>Fast turnaround</span>
           </motion.div>
         </div>
