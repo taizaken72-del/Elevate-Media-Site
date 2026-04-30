@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { CheckCircle2, MessageCircle } from "lucide-react";
+import { CheckCircle2, MessageCircle, Smartphone, PhoneOff, TrendingDown, Wrench, Clock, Globe, Phone, Star } from "lucide-react";
 import Navbar from "@/components/navbar";
 import Footer from "@/components/footer";
 import FloatingWhatsapp from "@/components/floating-whatsapp";
@@ -109,14 +109,60 @@ export default function Home() {
       </section>
 
       {/* Problem Section */}
-      <section className="py-24 px-4 bg-slate-50">
-        <div className="max-w-4xl mx-auto text-center space-y-8">
-          <h2 className="text-3xl md:text-4xl font-bold text-slate-900">
-            Is your current website costing you jobs?
-          </h2>
-          <p className="text-lg md:text-xl text-slate-600 max-w-2xl mx-auto leading-relaxed">
-            Many local businesses lose customers every day because their website is outdated, slow, hard to use on phones, or missing clear ways to call or request a quote. If your website isn't bringing in calls, it's not doing its job.
-          </p>
+      <section className="py-24 px-6 bg-slate-50">
+        <div className="max-w-5xl mx-auto">
+          <div className="text-center mb-14">
+            <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mb-4">
+              Is your current website costing you jobs?
+            </h2>
+            <p className="text-lg text-slate-500 max-w-2xl mx-auto">
+              Most local service businesses lose customers before they even pick up the phone. Here's why.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+            {[
+              {
+                icon: <Smartphone className="w-7 h-7 text-red-500" />,
+                title: "Looks broken on phones",
+                desc: "Over 70% of your customers are searching on a phone. If your site is hard to use on mobile, they're calling your competitor instead.",
+              },
+              {
+                icon: <PhoneOff className="w-7 h-7 text-red-500" />,
+                title: "No easy way to call or quote",
+                desc: "If a customer has to hunt for your phone number or figure out how to contact you, they won't. They'll just leave.",
+              },
+              {
+                icon: <TrendingDown className="w-7 h-7 text-red-500" />,
+                title: "Looks outdated or unprofessional",
+                desc: "A bad website tells customers you might do bad work. First impressions matter — and your website is usually the first one.",
+              },
+            ].map((item, i) => (
+              <motion.div
+                key={i}
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ delay: i * 0.1 }}
+                className="bg-white rounded-2xl p-7 border border-red-100 shadow-sm"
+              >
+                <div className="w-12 h-12 bg-red-50 rounded-xl flex items-center justify-center mb-5">
+                  {item.icon}
+                </div>
+                <h3 className="text-lg font-bold text-slate-900 mb-3">{item.title}</h3>
+                <p className="text-slate-500 leading-relaxed text-sm">{item.desc}</p>
+              </motion.div>
+            ))}
+          </div>
+
+          <div className="text-center">
+            <button
+              onClick={scrollToContact}
+              className="px-8 py-4 bg-primary hover:bg-primary/90 text-white font-bold rounded-lg shadow-lg transition-all active:scale-95 text-base"
+            >
+              Get a Free Website Preview
+            </button>
+          </div>
         </div>
       </section>
 
@@ -201,18 +247,36 @@ export default function Home() {
       </section>
 
       {/* Industries Section */}
-      <section id="industries" className="py-24 px-4 bg-slate-50">
-        <div className="max-w-5xl mx-auto text-center space-y-12">
-          <h2 className="text-3xl md:text-4xl font-bold text-slate-900">Who we build for</h2>
-          <div className="flex flex-wrap justify-center gap-4">
+      <section id="industries" className="py-24 px-6 bg-slate-50">
+        <div className="max-w-5xl mx-auto text-center">
+          <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mb-4">Who we build for</h2>
+          <p className="text-slate-500 text-lg mb-14">If your business takes service calls, we know how to build your site.</p>
+          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-4">
             {[
-              "Plumbing", "Electrical", "Rug cleaning", "Pressure washing", 
-              "Landscaping", "Roofing", "HVAC", "Cleaning services", 
-              "Handyman services", "Other local service businesses"
-            ].map((industry, i) => (
-              <span key={i} className="px-6 py-3 bg-white border border-slate-200 rounded-full text-slate-700 font-medium shadow-sm">
-                {industry}
-              </span>
+              { label: "Plumbing", icon: <Wrench className="w-5 h-5" /> },
+              { label: "Electrical", icon: <Star className="w-5 h-5" /> },
+              { label: "Rug Cleaning", icon: <CheckCircle2 className="w-5 h-5" /> },
+              { label: "Pressure Washing", icon: <Globe className="w-5 h-5" /> },
+              { label: "Landscaping", icon: <TrendingDown className="w-5 h-5 rotate-180" /> },
+              { label: "Roofing", icon: <CheckCircle2 className="w-5 h-5" /> },
+              { label: "HVAC", icon: <Wrench className="w-5 h-5" /> },
+              { label: "Cleaning", icon: <Star className="w-5 h-5" /> },
+              { label: "Handyman", icon: <Wrench className="w-5 h-5" /> },
+              { label: "Any Local Service", icon: <Phone className="w-5 h-5" /> },
+            ].map((item, i) => (
+              <motion.div
+                key={i}
+                initial={{ opacity: 0, scale: 0.95 }}
+                whileInView={{ opacity: 1, scale: 1 }}
+                viewport={{ once: true }}
+                transition={{ delay: i * 0.05 }}
+                className="bg-white border border-slate-200 rounded-2xl p-5 flex flex-col items-center gap-3 shadow-sm hover:shadow-md hover:border-primary/40 transition-all"
+              >
+                <div className="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+                  {item.icon}
+                </div>
+                <span className="font-semibold text-slate-700 text-sm text-center">{item.label}</span>
+              </motion.div>
             ))}
           </div>
         </div>
@@ -303,26 +367,34 @@ export default function Home() {
       </section>
 
       {/* Why Choose Us */}
-      <section className="py-24 px-4 bg-slate-50">
-        <div className="max-w-4xl mx-auto space-y-16">
-          <h2 className="text-3xl md:text-4xl font-bold text-slate-900 text-center">Why local businesses trust us</h2>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-10">
+      <section className="py-24 px-6 bg-slate-50">
+        <div className="max-w-5xl mx-auto">
+          <h2 className="text-3xl md:text-4xl font-bold text-slate-900 text-center mb-16">Why local businesses trust us</h2>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {[
-              { title: "Built to get more calls", desc: "Every design decision is made to turn a visitor into a phone call." },
-              { title: "Simple monthly maintenance", desc: "We handle the hosting, security, and updates so you don't have to." },
-              { title: "No confusing tech", desc: "We speak plain English, not developer jargon." },
-              { title: "Fast turnaround", desc: "Get your new site up and running in days, not months." },
-              { title: "Designed for local services", desc: "We know what your customers are looking for when they need a pro." }
+              { icon: <Phone className="w-5 h-5 text-primary" />, title: "Built to get more calls", desc: "Every design decision is made to turn a visitor into a phone call. Clear buttons, fast load times, easy contact." },
+              { icon: <Wrench className="w-5 h-5 text-primary" />, title: "Simple monthly maintenance", desc: "We handle the hosting, security, and updates every month so you never have to think about it." },
+              { icon: <MessageCircle className="w-5 h-5 text-primary" />, title: "No confusing tech", desc: "We speak plain English, not developer jargon. You tell us what you need — we make it happen." },
+              { icon: <Clock className="w-5 h-5 text-primary" />, title: "Fast turnaround", desc: "Get your new site live in days, not months. We move quickly and don't drag things out." },
+              { icon: <Globe className="w-5 h-5 text-primary" />, title: "Designed for local services", desc: "We know what your customers search for when they need a pro — and we build around that." },
+              { icon: <Star className="w-5 h-5 text-primary" />, title: "Free preview before you pay", desc: "We build a preview of your site for free. You only pay once you love what you see." },
             ].map((reason, i) => (
-              <div key={i} className="flex gap-4">
-                <div className="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center shrink-0">
-                  <CheckCircle2 className="w-5 h-5 text-primary" />
+              <motion.div
+                key={i}
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ delay: i * 0.08 }}
+                className="bg-white rounded-2xl p-7 border border-border shadow-sm flex gap-4"
+              >
+                <div className="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center shrink-0 mt-0.5">
+                  {reason.icon}
                 </div>
                 <div>
-                  <h3 className="text-xl font-bold text-slate-900 mb-2">{reason.title}</h3>
-                  <p className="text-slate-600 leading-relaxed">{reason.desc}</p>
+                  <h3 className="text-lg font-bold text-slate-900 mb-2">{reason.title}</h3>
+                  <p className="text-slate-500 leading-relaxed text-sm">{reason.desc}</p>
                 </div>
-              </div>
+              </motion.div>
             ))}
           </div>
         </div>
