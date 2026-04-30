@@ -267,11 +267,11 @@ export default function Home() {
           <div className="max-w-md mx-auto bg-white rounded-2xl p-8 text-slate-900 shadow-2xl relative overflow-hidden">
             <div className="absolute top-0 left-0 w-full h-2 bg-primary" />
             <h3 className="text-2xl font-bold mb-2">Local Service Website Plan</h3>
-            <div className="flex items-baseline justify-center gap-2 my-6">
-              <span className="text-5xl font-extrabold">$350</span>
-              <span className="text-slate-500 font-medium">upfront</span>
+            <div className="my-6 flex flex-col items-center gap-1">
+              <span className="text-2xl font-semibold text-slate-400 line-through">$950</span>
+              <span className="text-5xl font-extrabold text-slate-900">$350</span>
+              <span className="text-sm font-semibold text-red-500 mt-1">Offer expires May 31st, 2026</span>
             </div>
-            <div className="text-xl font-semibold text-slate-700 mb-8">+ $40/month</div>
 
             <ul className="space-y-4 text-left mb-8">
               {[
