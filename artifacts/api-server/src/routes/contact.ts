@@ -1,6 +1,7 @@
 import { Router } from "express";
 import { db, contactSubmissionsTable } from "@workspace/db";
 import { SubmitContactBody } from "@workspace/api-zod";
+import { sendContactNotification } from "../mailer";
 
 const router = Router();
 
@@ -23,6 +24,10 @@ router.post("/contact", async (req, res) => {
     .returning();
 
   req.log.info({ submissionId: submission.id }, "Contact form submitted");
+
+  sendContactNotification({ name, businessName, email, phone, message }).catch((err) => {
+    req.log.error({ err }, "Failed to send contact notification email");
+  });
 
   res.status(201).json({
     id: submission.id,
