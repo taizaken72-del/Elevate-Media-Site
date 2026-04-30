@@ -108,6 +108,54 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Zero Risk Guarantee Banner */}
+      <section className="py-20 px-6" style={{ background: "linear-gradient(135deg, #0f172a 0%, #1e3a6e 50%, #0f172a 100%)" }}>
+        <div className="max-w-4xl mx-auto text-center">
+          <motion.div
+            initial={{ opacity: 0, y: 24 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            className="space-y-8"
+          >
+            <div className="inline-flex items-center gap-2 bg-primary/20 border border-primary/40 text-primary font-semibold text-sm px-5 py-2 rounded-full">
+              <CheckCircle2 className="w-4 h-4" />
+              Zero Risk Guarantee
+            </div>
+
+            <h2 className="text-3xl md:text-5xl font-extrabold text-white leading-tight">
+              We build your website first.<br />
+              <span className="text-primary">You don't pay a penny until you love it.</span>
+            </h2>
+
+            <p className="text-slate-300 text-lg md:text-xl max-w-2xl mx-auto leading-relaxed">
+              No upfront cost. No contract. No risk. We design your full site, show it to you, and you only pay if you're happy with what you see.
+            </p>
+
+            <div className="flex flex-col sm:flex-row items-center justify-center gap-6 pt-2">
+              {[
+                { icon: <CheckCircle2 className="w-5 h-5 text-primary shrink-0" />, text: "We design your site completely for free" },
+                { icon: <CheckCircle2 className="w-5 h-5 text-primary shrink-0" />, text: "You review it before committing to anything" },
+                { icon: <CheckCircle2 className="w-5 h-5 text-primary shrink-0" />, text: "Pay only when you're 100% satisfied" },
+              ].map((item, i) => (
+                <div key={i} className="flex items-center gap-2 text-slate-200 font-medium">
+                  {item.icon}
+                  <span>{item.text}</span>
+                </div>
+              ))}
+            </div>
+
+            <div className="pt-4">
+              <button
+                onClick={scrollToContact}
+                className="px-10 py-4 bg-primary hover:bg-primary/90 text-white font-bold rounded-lg shadow-xl transition-all active:scale-95 text-lg"
+              >
+                See Your Site for Free →
+              </button>
+            </div>
+          </motion.div>
+        </div>
+      </section>
+
       {/* Problem Section */}
       <section className="py-24 px-6 bg-slate-50">
         <div className="max-w-5xl mx-auto">
