@@ -1,0 +1,81 @@
+Build a modern website for a business called “Elevate Media Co.”
+
+Elevate Media Co builds and maintains websites for local service businesses like plumbers, electricians, rug cleaning companies, pressure washing companies, landscapers, cleaners, roofers, HVAC companies, and other service-based businesses.
+
+The goal of the website is to get business owners to request a free website preview.
+
+Style:
+Clean, professional, trustworthy, modern, mobile-first, simple, and focused on conversions.
+
+Main sections:
+
+1. Hero section
+Headline: “Websites That Help Local Service Businesses Get More Calls”
+Subheadline: “We build fast, mobile-friendly websites for plumbers, electricians, rug cleaning companies, pressure washers, landscapers, cleaners, and contractors — then maintain everything for you monthly.”
+Buttons:
+“Get a Free Website Preview”
+“See Pricing”
+
+2. Problem section
+Explain that many local businesses lose customers because their website is outdated, slow, hard to use on phones, or missing clear ways to call or request a quote.
+
+3. Services section
+Include:
+- Custom website design
+- Mobile-friendly layout
+- Click-to-call buttons
+- Contact forms
+- Google Maps integration
+- Service pages
+- Basic local SEO setup
+- Monthly maintenance and small updates
+
+4. Pricing section
+Plan name: Local Service Website Plan
+Price: $350 upfront + $40/month
+Includes:
+- Custom 1–5 page website
+- Mobile-friendly design
+- Contact form
+- Click-to-call button
+- Google Maps section
+- Basic local SEO
+- Monthly maintenance
+- Small monthly updates
+
+5. Industries section
+List:
+- Plumbing
+- Electrical
+- Rug cleaning
+- Pressure washing
+- Landscaping
+- Roofing
+- HVAC
+- Cleaning services
+- Handyman services
+- Other local service businesses
+
+6. Portfolio/demo section
+Show 3 demo projects:
+- Rug cleaning website
+- Electrical services website
+- Pressure washing website
+
+7. Why choose us section
+Mention:
+- Built to get more calls
+- Simple monthly maintenance
+- No confusing tech
+- Fast turnaround
+- Designed for local service businesses
+
+8. Contact section
+Include a form with:
+Name, business name, email, phone number, message
+
+Footer:
+Elevate Media Co
+Tagline: “Simple websites. More calls. Less stress.”
+
+Use HTML, CSS, and JavaScript. Make it responsive and ready to deploy.

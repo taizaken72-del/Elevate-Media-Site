@@ -8,3 +8,29 @@
 export interface HealthStatus {
   status: string;
 }
+
+export interface ContactFormInput {
+  /** @minLength 1 */
+  name: string;
+  /** @minLength 1 */
+  businessName: string;
+  email: string;
+  phone: string;
+  /** @minLength 1 */
+  message: string;
+}
+
+export interface ContactSubmission {
+  id: number;
+  name: string;
+  businessName: string;
+  email: string;
+  phone: string;
+  message: string;
+  createdAt: string;
+}
+
+export interface ApiError {
+  error: string;
+  details?: string;
+}

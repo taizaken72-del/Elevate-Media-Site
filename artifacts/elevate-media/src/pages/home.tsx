@@ -1,0 +1,282 @@
+import { motion } from "framer-motion";
+import { CheckCircle2, MessageCircle } from "lucide-react";
+import Navbar from "@/components/navbar";
+import Footer from "@/components/footer";
+import FloatingWhatsapp from "@/components/floating-whatsapp";
+import ContactForm from "@/components/contact-form";
+
+export default function Home() {
+  const scrollToContact = () => {
+    document.getElementById("contact")?.scrollIntoView({ behavior: "smooth" });
+  };
+
+  const scrollToPricing = () => {
+    document.getElementById("pricing")?.scrollIntoView({ behavior: "smooth" });
+  };
+
+  return (
+    <div className="min-h-[100dvh] flex flex-col w-full font-sans bg-background text-foreground overflow-x-hidden">
+      <Navbar />
+
+      {/* Hero Section */}
+      <section className="relative pt-32 pb-20 md:pt-48 md:pb-32 px-4 flex items-center justify-center overflow-hidden">
+        <div className="absolute inset-0 bg-slate-900 -z-10">
+          <div className="absolute inset-0 opacity-10 bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-primary via-slate-900 to-slate-900" />
+        </div>
+        <div className="max-w-5xl mx-auto text-center space-y-8 z-10">
+          <motion.h1 
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.5 }}
+            className="text-4xl md:text-6xl lg:text-7xl font-bold tracking-tight text-white"
+          >
+            Websites That Help Local Service Businesses <span className="text-primary">Get More Calls</span>
+          </motion.h1>
+          
+          <motion.p 
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.5, delay: 0.1 }}
+            className="text-lg md:text-xl text-slate-300 max-w-3xl mx-auto leading-relaxed"
+          >
+            We build fast, mobile-friendly websites for plumbers, electricians, rug cleaning companies, pressure washers, landscapers, cleaners, and contractors — then maintain everything for you monthly.
+          </motion.p>
+
+          <motion.div 
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.5, delay: 0.2 }}
+            className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4"
+          >
+            <button 
+              onClick={scrollToContact}
+              className="w-full sm:w-auto px-8 py-4 bg-primary hover:bg-primary/90 text-primary-foreground font-semibold rounded-md shadow-lg transition-all active:scale-95"
+            >
+              Get a Free Website Preview
+            </button>
+            <button 
+              onClick={scrollToPricing}
+              className="w-full sm:w-auto px-8 py-4 bg-white/10 hover:bg-white/20 text-white font-semibold rounded-md backdrop-blur-sm transition-all active:scale-95"
+            >
+              See Pricing
+            </button>
+          </motion.div>
+        </div>
+      </section>
+
+      {/* Problem Section */}
+      <section className="py-24 px-4 bg-slate-50">
+        <div className="max-w-4xl mx-auto text-center space-y-8">
+          <h2 className="text-3xl md:text-4xl font-bold text-slate-900">
+            Is your current website costing you jobs?
+          </h2>
+          <p className="text-lg md:text-xl text-slate-600 max-w-2xl mx-auto leading-relaxed">
+            Many local businesses lose customers every day because their website is outdated, slow, hard to use on phones, or missing clear ways to call or request a quote. If your website isn't bringing in calls, it's not doing its job.
+          </p>
+        </div>
+      </section>
+
+      {/* Services Section */}
+      <section id="services" className="py-24 px-4 bg-white border-y border-border">
+        <div className="max-w-6xl mx-auto">
+          <div className="text-center mb-16 space-y-4">
+            <h2 className="text-3xl md:text-4xl font-bold text-slate-900">Everything you need, nothing you don't</h2>
+            <p className="text-lg text-slate-600">We handle the technical heavy lifting so you can focus on the job.</p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+            {[
+              "Custom website design",
+              "Mobile-friendly layout",
+              "Click-to-call buttons",
+              "Contact forms",
+              "Google Maps integration",
+              "Service pages",
+              "Basic local SEO setup",
+              "Monthly maintenance and small updates"
+            ].map((service, i) => (
+              <motion.div 
+                key={i}
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ delay: i * 0.1 }}
+                className="bg-slate-50 rounded-xl p-6 border border-border shadow-sm flex items-start gap-4"
+              >
+                <CheckCircle2 className="w-6 h-6 text-primary shrink-0" />
+                <span className="font-medium text-slate-800">{service}</span>
+              </motion.div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Pricing Section */}
+      <section id="pricing" className="py-24 px-4 bg-slate-900 text-white">
+        <div className="max-w-4xl mx-auto text-center space-y-12">
+          <div className="space-y-4">
+            <h2 className="text-3xl md:text-4xl font-bold">Simple, transparent pricing</h2>
+            <p className="text-lg text-slate-400">No hidden fees. No surprise charges.</p>
+          </div>
+
+          <div className="max-w-md mx-auto bg-white rounded-2xl p-8 text-slate-900 shadow-2xl relative overflow-hidden">
+            <div className="absolute top-0 left-0 w-full h-2 bg-primary" />
+            <h3 className="text-2xl font-bold mb-2">Local Service Website Plan</h3>
+            <div className="flex items-baseline justify-center gap-2 my-6">
+              <span className="text-5xl font-extrabold">$350</span>
+              <span className="text-slate-500 font-medium">upfront</span>
+            </div>
+            <div className="text-xl font-semibold text-slate-700 mb-8">+ $40/month</div>
+
+            <ul className="space-y-4 text-left mb-8">
+              {[
+                "Custom 1–5 page website",
+                "Mobile-friendly design",
+                "Contact form",
+                "Click-to-call button",
+                "Google Maps section",
+                "Basic local SEO",
+                "Monthly maintenance",
+                "Small monthly updates"
+              ].map((feature, i) => (
+                <li key={i} className="flex items-center gap-3">
+                  <CheckCircle2 className="w-5 h-5 text-primary" />
+                  <span className="text-slate-700">{feature}</span>
+                </li>
+              ))}
+            </ul>
+
+            <button 
+              onClick={scrollToContact}
+              className="w-full py-4 bg-primary hover:bg-primary/90 text-white font-bold rounded-lg transition-colors text-lg shadow-md"
+            >
+              Get a Free Website Preview
+            </button>
+          </div>
+        </div>
+      </section>
+
+      {/* Industries Section */}
+      <section id="industries" className="py-24 px-4 bg-slate-50">
+        <div className="max-w-5xl mx-auto text-center space-y-12">
+          <h2 className="text-3xl md:text-4xl font-bold text-slate-900">Who we build for</h2>
+          <div className="flex flex-wrap justify-center gap-4">
+            {[
+              "Plumbing", "Electrical", "Rug cleaning", "Pressure washing", 
+              "Landscaping", "Roofing", "HVAC", "Cleaning services", 
+              "Handyman services", "Other local service businesses"
+            ].map((industry, i) => (
+              <span key={i} className="px-6 py-3 bg-white border border-slate-200 rounded-full text-slate-700 font-medium shadow-sm">
+                {industry}
+              </span>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Portfolio Section */}
+      <section className="py-24 px-4 bg-white border-y border-border">
+        <div className="max-w-6xl mx-auto space-y-12">
+          <h2 className="text-3xl md:text-4xl font-bold text-slate-900 text-center">Built for performance</h2>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            {[
+              { name: "Rug Cleaning Pro", color: "from-blue-500 to-cyan-400" },
+              { name: "Bright Spark Electric", color: "from-yellow-400 to-orange-500" },
+              { name: "PowerWash Masters", color: "from-slate-700 to-slate-900" }
+            ].map((project, i) => (
+              <div key={i} className="group rounded-2xl overflow-hidden border border-border shadow-sm hover:shadow-xl transition-all duration-300">
+                <div className={`aspect-[4/3] w-full bg-gradient-to-br ${project.color} flex items-center justify-center p-8`}>
+                  <div className="w-full h-full bg-white/10 backdrop-blur-sm rounded-lg border border-white/20 shadow-2xl flex flex-col overflow-hidden">
+                    <div className="h-6 bg-white/20 flex items-center px-3 gap-1.5 border-b border-white/10">
+                      <div className="w-2 h-2 rounded-full bg-white/40" />
+                      <div className="w-2 h-2 rounded-full bg-white/40" />
+                      <div className="w-2 h-2 rounded-full bg-white/40" />
+                    </div>
+                    <div className="flex-1 flex items-center justify-center text-white font-bold text-xl drop-shadow-md">
+                      {project.name}
+                    </div>
+                  </div>
+                </div>
+                <div className="p-6 bg-white">
+                  <h3 className="text-xl font-bold text-slate-900">{project.name}</h3>
+                  <p className="text-slate-500 mt-2 text-sm">Responsive local service design</p>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Why Choose Us */}
+      <section className="py-24 px-4 bg-slate-50">
+        <div className="max-w-4xl mx-auto space-y-16">
+          <h2 className="text-3xl md:text-4xl font-bold text-slate-900 text-center">Why local businesses trust us</h2>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-10">
+            {[
+              { title: "Built to get more calls", desc: "Every design decision is made to turn a visitor into a phone call." },
+              { title: "Simple monthly maintenance", desc: "We handle the hosting, security, and updates so you don't have to." },
+              { title: "No confusing tech", desc: "We speak plain English, not developer jargon." },
+              { title: "Fast turnaround", desc: "Get your new site up and running in days, not months." },
+              { title: "Designed for local services", desc: "We know what your customers are looking for when they need a pro." }
+            ].map((reason, i) => (
+              <div key={i} className="flex gap-4">
+                <div className="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center shrink-0">
+                  <CheckCircle2 className="w-5 h-5 text-primary" />
+                </div>
+                <div>
+                  <h3 className="text-xl font-bold text-slate-900 mb-2">{reason.title}</h3>
+                  <p className="text-slate-600 leading-relaxed">{reason.desc}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Contact Section */}
+      <section id="contact" className="py-24 px-4 bg-white border-t border-border">
+        <div className="max-w-5xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16">
+          <div className="space-y-8">
+            <div>
+              <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mb-4">Request your free preview</h2>
+              <p className="text-lg text-slate-600">
+                Let us show you what a modern, call-generating website looks like for your business. No commitment required.
+              </p>
+            </div>
+            
+            <div className="space-y-4">
+              <div className="flex items-center gap-3 text-slate-700">
+                <div className="font-bold text-slate-900">Tai Zaken</div>
+              </div>
+              <div className="flex items-center gap-3 text-slate-700">
+                <a href="tel:7472526889" className="hover:text-primary transition-colors">(747) 252-6889</a>
+              </div>
+              <div className="flex items-center gap-3 text-slate-700">
+                <a href="mailto:elevatemedia.co.team@gmail.com" className="hover:text-primary transition-colors">elevatemedia.co.team@gmail.com</a>
+              </div>
+            </div>
+
+            <div className="pt-8 border-t border-slate-100">
+              <a 
+                href="https://wa.me/17472526889" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 text-primary font-semibold hover:text-primary/80 transition-colors"
+              >
+                <MessageCircle className="w-5 h-5" />
+                Or chat with us on WhatsApp →
+              </a>
+            </div>
+          </div>
+
+          <div className="bg-slate-50 p-8 rounded-2xl border border-border shadow-sm">
+            <ContactForm />
+          </div>
+        </div>
+      </section>
+
+      <Footer />
+      <FloatingWhatsapp />
+    </div>
+  );
+}

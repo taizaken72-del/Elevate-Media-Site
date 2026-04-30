@@ -6,4 +6,7 @@
  * OpenAPI spec version: 0.1.0
  */
 
+export * from "./apiError";
+export * from "./contactFormInput";
+export * from "./contactSubmission";
 export * from "./healthStatus";
