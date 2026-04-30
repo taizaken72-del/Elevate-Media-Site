@@ -48,7 +48,7 @@ export default function Home() {
             className="text-4xl md:text-6xl lg:text-7xl font-extrabold tracking-tight text-white leading-[1.1] mb-4"
           >
             Websites That Help<br />
-            Local Service Businesses
+            Service Businesses
           </motion.h1>
 
           {/* Accent line */}
