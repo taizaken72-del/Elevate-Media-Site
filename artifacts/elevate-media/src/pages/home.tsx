@@ -219,31 +219,55 @@ export default function Home() {
       </section>
 
       {/* Portfolio Section */}
-      <section className="py-24 px-4 bg-white border-y border-border">
+      <section className="py-24 px-6 bg-white border-y border-border">
         <div className="max-w-6xl mx-auto space-y-12">
-          <h2 className="text-3xl md:text-4xl font-bold text-slate-900 text-center">Built for performance</h2>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div className="text-center space-y-3">
+            <h2 className="text-3xl md:text-4xl font-bold text-slate-900">Real websites we've built</h2>
+            <p className="text-slate-500 text-lg">Live, working sites generating real calls for real businesses.</p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 items-start">
+            {/* Real project */}
+            <a
+              href="https://shinebroscr.info"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group md:col-span-1 rounded-2xl overflow-hidden border border-border shadow-sm hover:shadow-xl transition-all duration-300 block"
+            >
+              <div className="relative aspect-[4/3] w-full overflow-hidden bg-slate-100">
+                <img
+                  src="/portfolio-shinebros.png"
+                  alt="Shine Bros CR — Pressure Washing Website"
+                  className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
+                />
+                <div className="absolute top-3 left-3">
+                  <span className="bg-green-500 text-white text-xs font-bold px-2.5 py-1 rounded-full">Live Site</span>
+                </div>
+              </div>
+              <div className="p-6 bg-white">
+                <h3 className="text-xl font-bold text-slate-900">Shine Bros CR</h3>
+                <p className="text-slate-500 mt-1 text-sm">Pressure Washing — Nosara, Costa Rica</p>
+                <p className="text-primary text-sm font-medium mt-3 group-hover:underline">shinebroscr.info →</p>
+              </div>
+            </a>
+
+            {/* Coming soon cards */}
             {[
-              { name: "Rug Cleaning Pro", color: "from-blue-500 to-cyan-400" },
-              { name: "Bright Spark Electric", color: "from-yellow-400 to-orange-500" },
-              { name: "PowerWash Masters", color: "from-slate-700 to-slate-900" }
-            ].map((project, i) => (
-              <div key={i} className="group rounded-2xl overflow-hidden border border-border shadow-sm hover:shadow-xl transition-all duration-300">
-                <div className={`aspect-[4/3] w-full bg-gradient-to-br ${project.color} flex items-center justify-center p-8`}>
-                  <div className="w-full h-full bg-white/10 backdrop-blur-sm rounded-lg border border-white/20 shadow-2xl flex flex-col overflow-hidden">
-                    <div className="h-6 bg-white/20 flex items-center px-3 gap-1.5 border-b border-white/10">
-                      <div className="w-2 h-2 rounded-full bg-white/40" />
-                      <div className="w-2 h-2 rounded-full bg-white/40" />
-                      <div className="w-2 h-2 rounded-full bg-white/40" />
+              { label: "Your Industry", desc: "Could your business be next?" },
+              { label: "Your Industry", desc: "Could your business be next?" },
+            ].map((_, i) => (
+              <div key={i} className="rounded-2xl overflow-hidden border-2 border-dashed border-slate-200 bg-slate-50">
+                <div className="aspect-[4/3] w-full flex items-center justify-center bg-gradient-to-br from-slate-100 to-slate-200">
+                  <div className="text-center space-y-2 px-6">
+                    <div className="w-12 h-12 rounded-full bg-white border-2 border-dashed border-slate-300 flex items-center justify-center mx-auto">
+                      <span className="text-slate-400 text-2xl font-light">+</span>
                     </div>
-                    <div className="flex-1 flex items-center justify-center text-white font-bold text-xl drop-shadow-md">
-                      {project.name}
-                    </div>
+                    <p className="text-slate-400 font-semibold text-sm">Your site here</p>
                   </div>
                 </div>
                 <div className="p-6 bg-white">
-                  <h3 className="text-xl font-bold text-slate-900">{project.name}</h3>
-                  <p className="text-slate-500 mt-2 text-sm">Responsive local service design</p>
+                  <h3 className="text-lg font-bold text-slate-400">Coming Soon</h3>
+                  <p className="text-slate-400 mt-1 text-sm">Request your free preview today</p>
                 </div>
               </div>
             ))}
