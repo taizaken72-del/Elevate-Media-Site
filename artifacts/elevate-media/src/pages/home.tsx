@@ -222,22 +222,22 @@ export default function Home() {
       <section className="py-24 px-6 bg-white border-y border-border">
         <div className="max-w-6xl mx-auto space-y-12">
           <div className="text-center space-y-3">
-            <h2 className="text-3xl md:text-4xl font-bold text-slate-900">Real websites we've built</h2>
-            <p className="text-slate-500 text-lg">Live, working sites generating real calls for real businesses.</p>
+            <h2 className="text-3xl md:text-4xl font-bold text-slate-900">Websites We've Built</h2>
+            <p className="text-slate-500 text-lg">Fast, mobile-friendly, and built to get calls.</p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 items-start">
-            {/* Real project */}
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            {/* Shine Bros — real live site */}
             <a
               href="https://shinebroscr.info"
               target="_blank"
               rel="noopener noreferrer"
-              className="group md:col-span-1 rounded-2xl overflow-hidden border border-border shadow-sm hover:shadow-xl transition-all duration-300 block"
+              className="group rounded-2xl overflow-hidden border border-border shadow-sm hover:shadow-xl transition-all duration-300 block"
             >
               <div className="relative aspect-[4/3] w-full overflow-hidden bg-slate-100">
                 <img
                   src="/portfolio-shinebros.png"
-                  alt="Shine Bros CR — Pressure Washing Website"
+                  alt="Shine Bros CR"
                   className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
                 />
                 <div className="absolute top-3 left-3">
@@ -251,26 +251,53 @@ export default function Home() {
               </div>
             </a>
 
-            {/* Coming soon cards */}
-            {[
-              { label: "Your Industry", desc: "Could your business be next?" },
-              { label: "Your Industry", desc: "Could your business be next?" },
-            ].map((_, i) => (
-              <div key={i} className="rounded-2xl overflow-hidden border-2 border-dashed border-slate-200 bg-slate-50">
-                <div className="aspect-[4/3] w-full flex items-center justify-center bg-gradient-to-br from-slate-100 to-slate-200">
-                  <div className="text-center space-y-2 px-6">
-                    <div className="w-12 h-12 rounded-full bg-white border-2 border-dashed border-slate-300 flex items-center justify-center mx-auto">
-                      <span className="text-slate-400 text-2xl font-light">+</span>
-                    </div>
-                    <p className="text-slate-400 font-semibold text-sm">Your site here</p>
-                  </div>
-                </div>
-                <div className="p-6 bg-white">
-                  <h3 className="text-lg font-bold text-slate-400">Coming Soon</h3>
-                  <p className="text-slate-400 mt-1 text-sm">Request your free preview today</p>
+            {/* Plumbing demo */}
+            <a
+              href="/demo/plumbing"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group rounded-2xl overflow-hidden border border-border shadow-sm hover:shadow-xl transition-all duration-300 block"
+            >
+              <div className="relative aspect-[4/3] w-full overflow-hidden bg-slate-100">
+                <img
+                  src="/portfolio-plumbing.jpg"
+                  alt="BlueRidge Plumbing Demo"
+                  className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
+                />
+                <div className="absolute top-3 left-3">
+                  <span className="bg-blue-500 text-white text-xs font-bold px-2.5 py-1 rounded-full">Demo</span>
                 </div>
               </div>
-            ))}
+              <div className="p-6 bg-white">
+                <h3 className="text-xl font-bold text-slate-900">BlueRidge Plumbing</h3>
+                <p className="text-slate-500 mt-1 text-sm">Plumbing — Riverside County, CA</p>
+                <p className="text-primary text-sm font-medium mt-3 group-hover:underline">View demo →</p>
+              </div>
+            </a>
+
+            {/* Rug cleaning demo */}
+            <a
+              href="/demo/rugcleaning"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group rounded-2xl overflow-hidden border border-border shadow-sm hover:shadow-xl transition-all duration-300 block"
+            >
+              <div className="relative aspect-[4/3] w-full overflow-hidden bg-slate-100">
+                <img
+                  src="/portfolio-rugcleaning.jpg"
+                  alt="PureClean Rug Co. Demo"
+                  className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
+                />
+                <div className="absolute top-3 left-3">
+                  <span className="bg-blue-500 text-white text-xs font-bold px-2.5 py-1 rounded-full">Demo</span>
+                </div>
+              </div>
+              <div className="p-6 bg-white">
+                <h3 className="text-xl font-bold text-slate-900">PureClean Rug Co.</h3>
+                <p className="text-slate-500 mt-1 text-sm">Rug Cleaning — Los Angeles, CA</p>
+                <p className="text-primary text-sm font-medium mt-3 group-hover:underline">View demo →</p>
+              </div>
+            </a>
           </div>
         </div>
       </section>
