@@ -44,11 +44,11 @@ export default function Home() {
             transition={{ duration: 0.6, delay: 0.1 }}
             className="font-extrabold tracking-tight leading-[1.05] mb-8"
           >
-            <span className="block text-4xl md:text-5xl lg:text-6xl text-blue-400">
-              Websites That Help Local<br />Service Businesses
+            <span className="block text-3xl md:text-4xl lg:text-5xl text-blue-400 mb-2">
+              Websites That Help Local Service Businesses
             </span>
-            <span className="block text-5xl md:text-7xl lg:text-8xl text-white mt-1">
-              Get More Calls
+            <span className="block text-5xl md:text-7xl lg:text-8xl text-white">
+              Get More Calls and Jobs
             </span>
           </motion.h1>
 
@@ -58,7 +58,7 @@ export default function Home() {
             transition={{ duration: 0.6, delay: 0.3 }}
             className="text-lg md:text-xl text-slate-200 max-w-3xl mx-auto leading-relaxed mb-10"
           >
-            We build clean, professional websites for plumbers, landscapers, pressure washing companies, cleaners, and other local service businesses.
+            Built for plumbers, landscapers, cleaners, and local service businesses.
           </motion.p>
 
           <motion.div
@@ -71,7 +71,7 @@ export default function Home() {
               onClick={scrollToContact}
               className="w-full sm:w-auto px-9 py-4 bg-blue-600 hover:bg-blue-500 text-white font-bold rounded-lg shadow-xl shadow-blue-900/50 transition-all active:scale-95 text-lg"
             >
-              Book a Free 10-Minute Website Demo
+              Book a Free 10-Minute Demo
             </button>
             <button
               onClick={scrollToPricing}
@@ -137,7 +137,7 @@ export default function Home() {
                 onClick={scrollToContact}
                 className="px-10 py-4 bg-primary hover:bg-primary/90 text-white font-bold rounded-lg shadow-lg transition-all active:scale-95 text-lg"
               >
-                See Your Site for Free →
+                Book a Free 10-Minute Demo →
               </button>
             </div>
           </motion.div>
@@ -199,7 +199,7 @@ export default function Home() {
               Is your current website costing you jobs?
             </h2>
             <p className="text-lg text-slate-500 max-w-2xl mx-auto">
-              Most local service businesses lose customers before they even pick up the phone. Here's why.
+              Most local businesses lose customers because they don't have a proper website — or their current one doesn't bring in calls. I build simple, clean websites that turn visitors into paying customers.
             </p>
           </div>
 
@@ -243,7 +243,7 @@ export default function Home() {
               onClick={scrollToContact}
               className="px-8 py-4 bg-primary hover:bg-primary/90 text-white font-bold rounded-lg shadow-lg transition-all active:scale-95 text-base"
             >
-              Get a Free Website Preview
+              Book a Free 10-Minute Demo
             </button>
           </div>
         </div>
@@ -344,7 +344,7 @@ export default function Home() {
               onClick={scrollToContact}
               className="px-9 py-4 bg-primary hover:bg-primary/90 text-white font-bold rounded-lg shadow-md transition-all active:scale-95 text-lg"
             >
-              Get a Free Demo
+              Book a Free 10-Minute Demo
             </button>
           </div>
         </div>
@@ -385,6 +385,72 @@ export default function Home() {
         </div>
       </section>
 
+      {/* ── How It Works ── */}
+      <section className="py-24 px-6 bg-slate-50 border-y border-slate-200">
+        <div className="max-w-5xl mx-auto">
+          <div className="text-center mb-16">
+            <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mb-4">How It Works</h2>
+            <p className="text-slate-500 text-lg">Simple. Fast. Zero upfront risk.</p>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            {[
+              {
+                step: "1",
+                title: "Quick call",
+                desc: "We have a short 10-minute call to learn about your business, services, and what you're looking for.",
+                icon: <Phone className="w-6 h-6 text-primary" />,
+              },
+              {
+                step: "2",
+                title: "I build your site",
+                desc: "I design a clean, professional website for your business — completely for free. No upfront payment needed.",
+                icon: <Globe className="w-6 h-6 text-primary" />,
+              },
+              {
+                step: "3",
+                title: "You review it",
+                desc: "I send you the site to look at. You give feedback, request changes, or approve it — all before paying anything.",
+                icon: <CheckCircle2 className="w-6 h-6 text-primary" />,
+              },
+              {
+                step: "4",
+                title: "If you like it, you pay once",
+                desc: "Love what you see? Pay once and it's yours. If not, you walk away with no charge. Simple as that.",
+                icon: <Star className="w-6 h-6 text-primary" />,
+              },
+            ].map((item, i) => (
+              <motion.div
+                key={i}
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ delay: i * 0.1 }}
+                className="bg-white rounded-2xl p-7 border border-slate-200 shadow-sm relative"
+              >
+                <div className="absolute -top-4 left-7 w-8 h-8 bg-primary rounded-full flex items-center justify-center text-white font-black text-sm shadow-md">
+                  {item.step}
+                </div>
+                <div className="w-11 h-11 bg-primary/10 rounded-xl flex items-center justify-center mb-4 mt-2">
+                  {item.icon}
+                </div>
+                <h3 className="text-lg font-bold text-slate-900 mb-2">{item.title}</h3>
+                <p className="text-slate-500 text-sm leading-relaxed">{item.desc}</p>
+              </motion.div>
+            ))}
+          </div>
+
+          <div className="text-center mt-12">
+            <button
+              onClick={scrollToContact}
+              className="px-10 py-4 bg-primary hover:bg-primary/90 text-white font-bold rounded-lg shadow-lg transition-all active:scale-95 text-lg"
+            >
+              Book a Free 10-Minute Demo
+            </button>
+          </div>
+        </div>
+      </section>
+
       {/* ── Mid-page CTA ── */}
       <section
         className="py-20 px-6 text-white text-center"
@@ -406,7 +472,7 @@ export default function Home() {
             onClick={scrollToContact}
             className="px-10 py-4 bg-blue-500 hover:bg-blue-400 text-white font-bold rounded-lg shadow-xl transition-all active:scale-95 text-lg"
           >
-            Get a Free Demo
+            Book a Free 10-Minute Demo
           </button>
         </motion.div>
       </section>
@@ -450,7 +516,7 @@ export default function Home() {
               onClick={scrollToContact}
               className="w-full py-4 bg-primary hover:bg-primary/90 text-white font-bold rounded-lg transition-colors text-lg shadow-md"
             >
-              Book a Free 10-Minute Website Demo
+              Book a Free 10-Minute Demo
             </button>
           </div>
         </div>
@@ -554,7 +620,7 @@ export default function Home() {
                 onClick={scrollToContact}
                 className="px-8 py-4 bg-primary hover:bg-primary/90 text-white font-bold rounded-lg transition-all active:scale-95 w-full"
               >
-                Get a Free Demo
+                Book a Free 10-Minute Demo
               </button>
             </motion.div>
           </div>
@@ -601,7 +667,7 @@ export default function Home() {
           <div className="space-y-8">
             <div>
               <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mb-4">
-                Book a Free 10-Minute Website Demo
+                Book a Free 10-Minute Demo
               </h2>
               <p className="text-lg text-slate-600">
                 Let us show you what a modern, call-generating website looks like for your business. No commitment required.

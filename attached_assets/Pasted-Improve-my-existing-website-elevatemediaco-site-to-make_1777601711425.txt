@@ -1,0 +1,85 @@
+Improve my existing website (elevatemediaco.site) to make it look more professional, trustworthy, and focused on getting clients.
+
+Do NOT rebuild the site — keep the structure, but improve the content, sections, and layout.
+
+---
+
+1. HERO SECTION (VERY IMPORTANT)
+- Change headline to:
+"Websites That Help Local Service Businesses Get More Calls and Jobs"
+- Add subtext:
+"Built for plumbers, landscapers, cleaners, and local service businesses"
+- Add a strong button:
+"Book a Free 10-Minute Demo"
+- Make the button large and very visible
+
+---
+
+2. ADD TRUST / PROOF SECTION
+Create a section called "Recent Work"
+
+Add 2–3 example/demo projects:
+- Plumbing website
+- Landscaping website
+- Pressure washing website
+
+Each should have:
+- Screenshot or preview
+- Short description
+
+---
+
+3. ADD STRONG VALUE SECTION
+Add a section that explains the problem:
+
+"Most local businesses lose customers because they don’t have a proper website or their current one doesn’t bring in calls. I build simple, clean websites that turn visitors into paying customers."
+
+---
+
+4. MAKE IT MORE NICHE
+Add this line clearly on the homepage:
+
+"Built specifically for local service businesses like plumbing, landscaping, cleaning, and more."
+
+---
+
+5. IMPROVE CALL-TO-ACTION (VERY IMPORTANT)
+Replace any weak "Contact" buttons with:
+
+"Book a Free 10-Minute Demo"
+
+Repeat this button multiple times on the page.
+
+---
+
+6. ADD SIMPLE PROCESS SECTION
+Add a section:
+
+"How It Works"
+
+Step 1: Quick call  
+Step 2: I build your site  
+Step 3: You review it  
+Step 4: If you like it, you pay once and it’s yours  
+
+---
+
+7. ADD TRUST ELEMENTS
+Add small trust points like:
+- Fast turnaround
+- Simple one-time payment
+- No upfront risk
+
+---
+
+8. DESIGN IMPROVEMENTS
+- Improve spacing (more padding between sections)
+- Make everything cleaner and easier to read
+- Keep colors consistent
+- Make it look modern and minimal
+
+---
+
+IMPORTANT:
+Focus on making the site feel like a real business that gets results, not just a design portfolio.
+Keep it simple, clean, and focused on getting clients.
