@@ -44,11 +44,11 @@ export default function Home() {
             transition={{ duration: 0.6, delay: 0.1 }}
             className="font-extrabold tracking-tight leading-[1.05] mb-8"
           >
-            <span className="block text-3xl md:text-4xl lg:text-5xl text-blue-400 mb-2">
-              Websites That Help Local Service Businesses
-            </span>
             <span className="block text-5xl md:text-7xl lg:text-8xl text-white">
-              Get More Calls and Jobs
+              Websites That Get Local Service Businesses
+            </span>
+            <span className="block text-5xl md:text-7xl lg:text-8xl text-blue-400">
+              More Calls and Jobs
             </span>
           </motion.h1>
 
@@ -58,7 +58,7 @@ export default function Home() {
             transition={{ duration: 0.6, delay: 0.3 }}
             className="text-lg md:text-xl text-slate-200 max-w-3xl mx-auto leading-relaxed mb-10"
           >
-            Built for plumbers, landscapers, cleaners, and local service businesses.
+            Built specifically for plumbers, landscapers, cleaning services, and local businesses that want more customers.
           </motion.p>
 
           <motion.div
@@ -191,34 +191,44 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ── Problem Section ── */}
-      <section className="py-24 px-6 bg-white">
+      {/* ── Urgency / Problem ── */}
+      <section className="py-24 px-6 bg-slate-900 text-white">
         <div className="max-w-5xl mx-auto">
-          <div className="text-center mb-14">
-            <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mb-4">
-              Is your current website costing you jobs?
+          <motion.div
+            initial={{ opacity: 0, y: 24 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            className="text-center mb-16"
+          >
+            <div className="inline-flex items-center gap-2 bg-red-500/10 border border-red-500/30 text-red-400 font-bold text-sm px-5 py-2 rounded-full mb-8">
+              <TrendingDown className="w-4 h-4" />
+              The Problem
+            </div>
+            <h2 className="text-3xl md:text-5xl font-extrabold leading-tight mb-6">
+              Most local businesses lose customers<br className="hidden md:block" /> every day without knowing it.
             </h2>
-            <p className="text-lg text-slate-500 max-w-2xl mx-auto">
-              Most local businesses lose customers because they don't have a proper website — or their current one doesn't bring in calls. I build simple, clean websites that turn visitors into paying customers.
+            <p className="text-slate-300 text-xl max-w-3xl mx-auto leading-relaxed">
+              Most local businesses lose customers because they don't have a proper website — or their current one isn't converting visitors into calls.{" "}
+              <span className="text-white font-bold">I fix that.</span>
             </p>
-          </div>
+          </motion.div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-14">
             {[
               {
-                icon: <Smartphone className="w-7 h-7 text-red-500" />,
+                icon: <Smartphone className="w-7 h-7 text-red-400" />,
                 title: "Looks broken on phones",
-                desc: "Over 70% of your customers are searching on a phone. If your site is hard to use on mobile, they're calling your competitor instead.",
+                desc: "Over 70% of your customers search on their phone. If your site is hard to use, they're calling your competitor.",
               },
               {
-                icon: <PhoneOff className="w-7 h-7 text-red-500" />,
+                icon: <PhoneOff className="w-7 h-7 text-red-400" />,
                 title: "No easy way to call or quote",
-                desc: "If a customer has to hunt for your phone number or figure out how to contact you, they won't. They'll just leave.",
+                desc: "If a customer has to hunt for your number, they won't. They'll leave and never come back.",
               },
               {
-                icon: <TrendingDown className="w-7 h-7 text-red-500" />,
-                title: "Looks outdated or unprofessional",
-                desc: "A bad website tells customers you might do bad work. First impressions matter — and your website is usually the first one.",
+                icon: <TrendingDown className="w-7 h-7 text-red-400" />,
+                title: "Looks unprofessional",
+                desc: "A bad website tells customers you might do bad work. First impressions decide if they call you — or someone else.",
               },
             ].map((item, i) => (
               <motion.div
@@ -227,13 +237,13 @@ export default function Home() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: i * 0.1 }}
-                className="bg-white rounded-2xl p-7 border border-red-100 shadow-sm"
+                className="bg-white/5 border border-white/10 rounded-2xl p-7"
               >
-                <div className="w-12 h-12 bg-red-50 rounded-xl flex items-center justify-center mb-5">
+                <div className="w-12 h-12 bg-red-500/10 rounded-xl flex items-center justify-center mb-5">
                   {item.icon}
                 </div>
-                <h3 className="text-lg font-bold text-slate-900 mb-3">{item.title}</h3>
-                <p className="text-slate-500 leading-relaxed text-sm">{item.desc}</p>
+                <h3 className="text-lg font-bold text-white mb-3">{item.title}</h3>
+                <p className="text-slate-400 leading-relaxed text-sm">{item.desc}</p>
               </motion.div>
             ))}
           </div>
@@ -241,7 +251,7 @@ export default function Home() {
           <div className="text-center">
             <button
               onClick={scrollToContact}
-              className="px-8 py-4 bg-primary hover:bg-primary/90 text-white font-bold rounded-lg shadow-lg transition-all active:scale-95 text-base"
+              className="px-10 py-4 bg-blue-500 hover:bg-blue-400 text-white font-bold rounded-lg shadow-xl transition-all active:scale-95 text-lg"
             >
               Book a Free 10-Minute Demo
             </button>
@@ -448,6 +458,46 @@ export default function Home() {
               Book a Free 10-Minute Demo
             </button>
           </div>
+        </div>
+      </section>
+
+      {/* ── About Me ── */}
+      <section className="py-24 px-6 bg-white border-b border-slate-100">
+        <div className="max-w-4xl mx-auto">
+          <motion.div
+            initial={{ opacity: 0, y: 24 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            className="flex flex-col md:flex-row items-center gap-12"
+          >
+            <div className="shrink-0">
+              <div className="w-36 h-36 rounded-full bg-gradient-to-br from-blue-500 to-blue-700 flex items-center justify-center shadow-xl shadow-blue-200">
+                <span className="text-5xl font-black text-white">TZ</span>
+              </div>
+            </div>
+            <div className="space-y-5 text-center md:text-left">
+              <div className="inline-flex items-center gap-2 bg-primary/10 border border-primary/20 text-primary font-bold text-sm px-4 py-1.5 rounded-full">
+                About Me
+              </div>
+              <h2 className="text-3xl md:text-4xl font-extrabold text-slate-900">
+                Hi, I'm Tai Zaken.
+              </h2>
+              <p className="text-slate-600 text-lg leading-relaxed max-w-2xl">
+                I build simple, high-converting websites for local service businesses. My goal isn't just to make your site look good — it's to help you get more calls and customers.
+              </p>
+              <p className="text-slate-500 leading-relaxed">
+                I work directly with business owners — no middlemen, no agencies, no delays. You get a clean, professional site that works on any device, loads fast, and makes it dead easy for customers to reach you.
+              </p>
+              <div className="flex flex-wrap gap-3 justify-center md:justify-start pt-2">
+                {["Fast turnaround", "Simple one-time payment", "Built for local service businesses", "Designed to get more calls"].map((t) => (
+                  <span key={t} className="inline-flex items-center gap-1.5 text-sm font-medium text-slate-700 bg-slate-100 px-3 py-1.5 rounded-full">
+                    <CheckCircle2 className="w-3.5 h-3.5 text-primary" />
+                    {t}
+                  </span>
+                ))}
+              </div>
+            </div>
+          </motion.div>
         </div>
       </section>
 
