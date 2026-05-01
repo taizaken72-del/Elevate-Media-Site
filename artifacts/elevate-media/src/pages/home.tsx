@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { CheckCircle2, MessageCircle, Smartphone, PhoneOff, TrendingDown, Wrench, Clock, Globe, Phone, Star } from "lucide-react";
+import { CheckCircle2, MessageCircle, Smartphone, PhoneOff, TrendingDown, Wrench, Clock, Globe, Phone, Star, Mail, ExternalLink, Droplets, Leaf, Car, Dumbbell } from "lucide-react";
 import Navbar from "@/components/navbar";
 import Footer from "@/components/footer";
 import FloatingWhatsapp from "@/components/floating-whatsapp";
@@ -18,19 +18,17 @@ export default function Home() {
     <div className="min-h-[100dvh] flex flex-col w-full font-sans bg-background text-foreground overflow-x-hidden">
       <Navbar />
 
-      {/* Hero Section */}
+      {/* ── Hero ── */}
       <section
         className="relative pt-36 pb-28 md:pt-56 md:pb-40 px-6 flex items-center justify-center overflow-hidden min-h-screen"
         style={{ background: "linear-gradient(160deg, #0f172a 0%, #0c1740 60%, #0f172a 100%)" }}
       >
-        {/* Blue glow accents */}
         <div className="pointer-events-none absolute inset-0 overflow-hidden">
           <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[900px] h-[500px] rounded-full bg-blue-600/20 blur-3xl" />
           <div className="absolute top-1/4 right-1/4 w-[400px] h-[300px] rounded-full bg-blue-500/10 blur-3xl" />
         </div>
 
         <div className="relative w-full max-w-5xl mx-auto text-center">
-          {/* Eyebrow */}
           <motion.p
             initial={{ opacity: 0, y: 10 }}
             animate={{ opacity: 1, y: 0 }}
@@ -40,32 +38,29 @@ export default function Home() {
             Elevate Media Co.
           </motion.p>
 
-          {/* Main headline */}
           <motion.h1
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.1 }}
-            className="font-extrabold tracking-tight leading-[1.05] mb-10"
+            className="font-extrabold tracking-tight leading-[1.05] mb-8"
           >
             <span className="block text-4xl md:text-5xl lg:text-6xl text-blue-400">
-              Websites That Help<br />Service Businesses
+              Websites That Help Local<br />Service Businesses
             </span>
             <span className="block text-5xl md:text-7xl lg:text-8xl text-white mt-1">
               Get More Calls
             </span>
           </motion.h1>
 
-          {/* Subheadline */}
           <motion.p
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.3 }}
             className="text-lg md:text-xl text-slate-200 max-w-3xl mx-auto leading-relaxed mb-10"
           >
-            We build fast, mobile-friendly websites for plumbers, electricians, rug cleaning companies, pressure washers, landscapers, cleaners, and contractors — then maintain everything for you monthly.
+            We build clean, professional websites for plumbers, landscapers, pressure washing companies, cleaners, and other local service businesses.
           </motion.p>
 
-          {/* CTAs */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
@@ -76,7 +71,7 @@ export default function Home() {
               onClick={scrollToContact}
               className="w-full sm:w-auto px-9 py-4 bg-blue-600 hover:bg-blue-500 text-white font-bold rounded-lg shadow-xl shadow-blue-900/50 transition-all active:scale-95 text-lg"
             >
-              Get a Free Website Preview
+              Book a Free 10-Minute Website Demo
             </button>
             <button
               onClick={scrollToPricing}
@@ -86,7 +81,6 @@ export default function Home() {
             </button>
           </motion.div>
 
-          {/* Trust bar */}
           <motion.div
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
@@ -100,59 +94,105 @@ export default function Home() {
             <span>Fast turnaround</span>
           </motion.div>
         </div>
-
       </section>
 
-      {/* Zero Risk Guarantee Banner */}
+      {/* ── Zero Risk Guarantee ── */}
       <section className="py-24 px-6 bg-white border-b border-slate-100">
-          <div className="max-w-4xl mx-auto text-center">
-            <motion.div
-              initial={{ opacity: 0, y: 24 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              className="space-y-8"
-            >
-              <div className="inline-flex items-center gap-2 bg-primary/10 border border-primary/30 text-primary font-bold text-sm px-5 py-2 rounded-full">
-                <CheckCircle2 className="w-4 h-4" />
-                Zero Risk Guarantee
-              </div>
+        <div className="max-w-4xl mx-auto text-center">
+          <motion.div
+            initial={{ opacity: 0, y: 24 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            className="space-y-8"
+          >
+            <div className="inline-flex items-center gap-2 bg-primary/10 border border-primary/30 text-primary font-bold text-sm px-5 py-2 rounded-full">
+              <CheckCircle2 className="w-4 h-4" />
+              Zero Risk Guarantee
+            </div>
 
-              <h2 className="text-3xl md:text-5xl font-extrabold text-slate-900 leading-tight">
-                We build your website first.<br />
-                <span className="text-primary">You don't pay a penny until you love it.</span>
-              </h2>
+            <h2 className="text-3xl md:text-5xl font-extrabold text-slate-900 leading-tight">
+              We build your website first.<br />
+              <span className="text-primary">You don't pay a penny until you love it.</span>
+            </h2>
 
-              <p className="text-slate-500 text-lg md:text-xl max-w-2xl mx-auto leading-relaxed">
-                No upfront cost. No contract. No risk. We design your full site, show it to you, and you only pay if you're happy with what you see.
-              </p>
+            <p className="text-slate-500 text-lg md:text-xl max-w-2xl mx-auto leading-relaxed">
+              No upfront cost. No contract. No risk. We design your full site, show it to you, and you only pay if you're happy with what you see.
+            </p>
 
-              <div className="flex flex-col sm:flex-row items-center justify-center gap-6 pt-2">
-                {[
-                  { icon: <CheckCircle2 className="w-5 h-5 text-primary shrink-0" />, text: "We design your site completely for free" },
-                  { icon: <CheckCircle2 className="w-5 h-5 text-primary shrink-0" />, text: "You review it before committing to anything" },
-                  { icon: <CheckCircle2 className="w-5 h-5 text-primary shrink-0" />, text: "Pay only when you're 100% satisfied" },
-                ].map((item, i) => (
-                  <div key={i} className="flex items-center gap-2 text-slate-700 font-semibold">
-                    {item.icon}
-                    <span>{item.text}</span>
-                  </div>
-                ))}
-              </div>
+            <div className="flex flex-col sm:flex-row items-center justify-center gap-6 pt-2">
+              {[
+                { text: "We design your site completely for free" },
+                { text: "You review it before committing to anything" },
+                { text: "Pay only when you're 100% satisfied" },
+              ].map((item, i) => (
+                <div key={i} className="flex items-center gap-2 text-slate-700 font-semibold">
+                  <CheckCircle2 className="w-5 h-5 text-primary shrink-0" />
+                  <span>{item.text}</span>
+                </div>
+              ))}
+            </div>
 
-              <div className="pt-4">
-                <button
-                  onClick={scrollToContact}
-                  className="px-10 py-4 bg-primary hover:bg-primary/90 text-white font-bold rounded-lg shadow-lg transition-all active:scale-95 text-lg"
-                >
-                  See Your Site for Free →
-                </button>
-              </div>
-            </motion.div>
-          </div>
+            <div className="pt-4">
+              <button
+                onClick={scrollToContact}
+                className="px-10 py-4 bg-primary hover:bg-primary/90 text-white font-bold rounded-lg shadow-lg transition-all active:scale-95 text-lg"
+              >
+                See Your Site for Free →
+              </button>
+            </div>
+          </motion.div>
+        </div>
       </section>
 
-      {/* Problem Section */}
-      <section className="py-24 px-6 bg-slate-50">
+      {/* ── What We Do ── */}
+      <section className="py-24 px-6 bg-slate-50 border-b border-slate-100">
+        <div className="max-w-5xl mx-auto">
+          <div className="text-center mb-14">
+            <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mb-4">
+              What we do — and why it works
+            </h2>
+            <p className="text-lg text-slate-500 max-w-2xl mx-auto">
+              Most local service businesses have outdated websites that lose them jobs every day. We fix that.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            {[
+              {
+                step: "01",
+                title: "We build a professional website",
+                desc: "Clean, modern design tailored to your service business — not a generic template. Mobile-first, fast-loading, and built to look great on any device.",
+              },
+              {
+                step: "02",
+                title: "We make it easy to contact you",
+                desc: "Click-to-call buttons, contact forms, and WhatsApp links placed right where customers look. The goal: turn every visitor into a call, message, or job.",
+              },
+              {
+                step: "03",
+                title: "We maintain everything monthly",
+                desc: "Hosting, security, updates, and small edits are all handled for you every month — so you stay focused on running your business.",
+              },
+            ].map((item, i) => (
+              <motion.div
+                key={i}
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ delay: i * 0.1 }}
+                className="bg-white rounded-2xl p-8 border border-slate-200 shadow-sm"
+              >
+                <div className="text-5xl font-black text-primary/15 mb-4 leading-none">{item.step}</div>
+                <h3 className="text-xl font-bold text-slate-900 mb-3">{item.title}</h3>
+                <p className="text-slate-500 leading-relaxed">{item.desc}</p>
+              </motion.div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ── Problem Section ── */}
+      <section className="py-24 px-6 bg-white">
         <div className="max-w-5xl mx-auto">
           <div className="text-center mb-14">
             <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mb-4">
@@ -209,15 +249,116 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Services Section */}
-      <section id="services" className="py-24 px-4 bg-white border-y border-border">
+      {/* ── Recent Work ── */}
+      <section className="py-24 px-6 bg-slate-50 border-y border-slate-200">
+        <div className="max-w-6xl mx-auto">
+          <div className="text-center mb-14">
+            <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mb-4">Recent Work</h2>
+            <p className="text-slate-500 text-lg max-w-xl mx-auto">
+              See the kind of websites we build. Clean, fast, and built to get your phone ringing.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+            {[
+              {
+                title: "Plumbing Website",
+                niche: "Plumbing",
+                desc: "A clean, trustworthy website built to turn visitors into calls — with service pages, Google Maps, and a click-to-call button.",
+                color: "bg-blue-50",
+                iconBg: "bg-blue-100",
+                icon: <Wrench className="w-8 h-8 text-blue-600" />,
+                href: "/demo/plumbing",
+                badge: "Demo",
+                badgeColor: "bg-blue-500",
+              },
+              {
+                title: "Pressure Washing Website",
+                niche: "Pressure Washing",
+                desc: "A bold, professional site that shows off the results — with before/after photos, service areas, and instant quote requests.",
+                color: "bg-cyan-50",
+                iconBg: "bg-cyan-100",
+                icon: <Droplets className="w-8 h-8 text-cyan-600" />,
+                href: "https://shinebroscr.info",
+                badge: "Live Site",
+                badgeColor: "bg-green-500",
+              },
+              {
+                title: "Landscaping Website",
+                niche: "Landscaping",
+                desc: "A fresh, visual website showcasing lawn care and landscaping services — with a gallery, service list, and easy contact options.",
+                color: "bg-green-50",
+                iconBg: "bg-green-100",
+                icon: <Leaf className="w-8 h-8 text-green-600" />,
+                href: null,
+                badge: "Coming Soon",
+                badgeColor: "bg-slate-400",
+              },
+            ].map((item, i) => (
+              <motion.div
+                key={i}
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ delay: i * 0.1 }}
+                className="bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-lg transition-all duration-300"
+              >
+                <div className={`relative ${item.color} h-48 flex items-center justify-center`}>
+                  <div className={`w-20 h-20 ${item.iconBg} rounded-2xl flex items-center justify-center`}>
+                    {item.icon}
+                  </div>
+                  <div className="absolute top-4 left-4">
+                    <span className={`${item.badgeColor} text-white text-xs font-bold px-3 py-1 rounded-full`}>
+                      {item.badge}
+                    </span>
+                  </div>
+                </div>
+                <div className="p-6">
+                  <h3 className="text-xl font-bold text-slate-900 mb-1">{item.title}</h3>
+                  <p className="text-primary text-sm font-medium mb-3">{item.niche}</p>
+                  <p className="text-slate-500 text-sm leading-relaxed mb-5">{item.desc}</p>
+                  {item.href ? (
+                    <a
+                      href={item.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-2 px-5 py-2.5 bg-primary hover:bg-primary/90 text-white font-semibold rounded-lg transition-all text-sm"
+                    >
+                      View Demo <ExternalLink className="w-4 h-4" />
+                    </a>
+                  ) : (
+                    <span className="inline-flex items-center gap-2 px-5 py-2.5 bg-slate-100 text-slate-400 font-semibold rounded-lg text-sm cursor-not-allowed">
+                      View Demo
+                    </span>
+                  )}
+                </div>
+              </motion.div>
+            ))}
+          </div>
+
+          <div className="text-center">
+            <p className="text-slate-500 mb-5 text-lg">
+              Want to see what your business website could look like?
+            </p>
+            <button
+              onClick={scrollToContact}
+              className="px-9 py-4 bg-primary hover:bg-primary/90 text-white font-bold rounded-lg shadow-md transition-all active:scale-95 text-lg"
+            >
+              Get a Free Demo
+            </button>
+          </div>
+        </div>
+      </section>
+
+      {/* ── Services Section ── */}
+      <section id="services" className="py-24 px-4 bg-white border-b border-border">
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-16 space-y-4">
             <h2 className="text-3xl md:text-4xl font-bold text-slate-900">Everything you need, nothing you don't</h2>
             <p className="text-lg text-slate-600">We handle the technical heavy lifting so you can focus on the job.</p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             {[
               "Custom website design",
               "Mobile-friendly layout",
@@ -228,7 +369,7 @@ export default function Home() {
               "Basic local SEO setup",
               "Monthly maintenance and small updates"
             ].map((service, i) => (
-              <motion.div 
+              <motion.div
                 key={i}
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
@@ -236,7 +377,7 @@ export default function Home() {
                 transition={{ delay: i * 0.1 }}
                 className="bg-slate-50 rounded-xl p-6 border border-border shadow-sm flex items-start gap-4"
               >
-                <CheckCircle2 className="w-6 h-6 text-primary shrink-0" />
+                <CheckCircle2 className="w-6 h-6 text-primary shrink-0 mt-0.5" />
                 <span className="font-medium text-slate-800">{service}</span>
               </motion.div>
             ))}
@@ -244,7 +385,33 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Pricing Section */}
+      {/* ── Mid-page CTA ── */}
+      <section
+        className="py-20 px-6 text-white text-center"
+        style={{ background: "linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%)" }}
+      >
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          className="max-w-2xl mx-auto space-y-6"
+        >
+          <h2 className="text-3xl md:text-4xl font-extrabold leading-tight">
+            Want to see what your business website could look like?
+          </h2>
+          <p className="text-slate-300 text-lg">
+            We'll build a free preview of your site in 24–48 hours. No commitment. No credit card.
+          </p>
+          <button
+            onClick={scrollToContact}
+            className="px-10 py-4 bg-blue-500 hover:bg-blue-400 text-white font-bold rounded-lg shadow-xl transition-all active:scale-95 text-lg"
+          >
+            Get a Free Demo
+          </button>
+        </motion.div>
+      </section>
+
+      {/* ── Pricing Section ── */}
       <section id="pricing" className="py-24 px-4 bg-slate-900 text-white">
         <div className="max-w-4xl mx-auto text-center space-y-12">
           <div className="space-y-4">
@@ -273,39 +440,35 @@ export default function Home() {
                 "Small monthly updates"
               ].map((feature, i) => (
                 <li key={i} className="flex items-center gap-3">
-                  <CheckCircle2 className="w-5 h-5 text-primary" />
+                  <CheckCircle2 className="w-5 h-5 text-primary shrink-0" />
                   <span className="text-slate-700">{feature}</span>
                 </li>
               ))}
             </ul>
 
-            <button 
+            <button
               onClick={scrollToContact}
               className="w-full py-4 bg-primary hover:bg-primary/90 text-white font-bold rounded-lg transition-colors text-lg shadow-md"
             >
-              Get a Free Website Preview
+              Book a Free 10-Minute Website Demo
             </button>
           </div>
         </div>
       </section>
 
-      {/* Industries Section */}
-      <section id="industries" className="py-24 px-6 bg-slate-50">
+      {/* ── Built For Local Service Businesses ── */}
+      <section id="industries" className="py-24 px-6 bg-white border-b border-slate-100">
         <div className="max-w-5xl mx-auto text-center">
-          <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mb-4">Who we build for</h2>
+          <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mb-4">Built For Local Service Businesses</h2>
           <p className="text-slate-500 text-lg mb-14">If your business takes service calls, we know how to build your site.</p>
-          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-4">
+          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-4">
             {[
-              { label: "Plumbing", icon: <Wrench className="w-5 h-5" /> },
-              { label: "Electrical", icon: <Star className="w-5 h-5" /> },
-              { label: "Rug Cleaning", icon: <CheckCircle2 className="w-5 h-5" /> },
-              { label: "Pressure Washing", icon: <Globe className="w-5 h-5" /> },
-              { label: "Landscaping", icon: <TrendingDown className="w-5 h-5 rotate-180" /> },
-              { label: "Roofing", icon: <CheckCircle2 className="w-5 h-5" /> },
-              { label: "HVAC", icon: <Wrench className="w-5 h-5" /> },
-              { label: "Cleaning", icon: <Star className="w-5 h-5" /> },
-              { label: "Handyman", icon: <Wrench className="w-5 h-5" /> },
-              { label: "Any Local Service", icon: <Phone className="w-5 h-5" /> },
+              { label: "Plumbers", icon: <Wrench className="w-6 h-6" /> },
+              { label: "Landscapers", icon: <Leaf className="w-6 h-6" /> },
+              { label: "Pressure Washing", icon: <Droplets className="w-6 h-6" /> },
+              { label: "Cleaning Services", icon: <Star className="w-6 h-6" /> },
+              { label: "Mobile Detailers", icon: <Car className="w-6 h-6" /> },
+              { label: "Small Gyms", icon: <Dumbbell className="w-6 h-6" /> },
             ].map((item, i) => (
               <motion.div
                 key={i}
@@ -313,20 +476,23 @@ export default function Home() {
                 whileInView={{ opacity: 1, scale: 1 }}
                 viewport={{ once: true }}
                 transition={{ delay: i * 0.05 }}
-                className="bg-white border border-slate-200 rounded-2xl p-5 flex flex-col items-center gap-3 shadow-sm hover:shadow-md hover:border-primary/40 transition-all"
+                className="bg-slate-50 border border-slate-200 rounded-2xl p-5 flex flex-col items-center gap-3 shadow-sm hover:shadow-md hover:border-primary/40 hover:bg-white transition-all"
               >
-                <div className="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+                <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary">
                   {item.icon}
                 </div>
                 <span className="font-semibold text-slate-700 text-sm text-center">{item.label}</span>
               </motion.div>
             ))}
           </div>
+
+          <div className="mt-12 p-6 bg-slate-50 rounded-2xl border border-slate-200 max-w-xl mx-auto">
+            <p className="text-slate-600 font-medium">Don't see your industry? <span className="text-primary font-bold">We build for any local service business.</span></p>
+          </div>
         </div>
       </section>
 
-
-      {/* Testimonials */}
+      {/* ── Testimonials ── */}
       <section className="py-24 px-6 bg-slate-900 text-white">
         <div className="max-w-5xl mx-auto">
           <div className="text-center mb-16">
@@ -368,7 +534,6 @@ export default function Home() {
               </div>
             </motion.div>
 
-            {/* CTA card */}
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
@@ -389,14 +554,14 @@ export default function Home() {
                 onClick={scrollToContact}
                 className="px-8 py-4 bg-primary hover:bg-primary/90 text-white font-bold rounded-lg transition-all active:scale-95 w-full"
               >
-                Get a Free Website Preview
+                Get a Free Demo
               </button>
             </motion.div>
           </div>
         </div>
       </section>
 
-      {/* Why Choose Us */}
+      {/* ── Why Choose Us ── */}
       <section className="py-24 px-6 bg-slate-50">
         <div className="max-w-5xl mx-auto">
           <h2 className="text-3xl md:text-4xl font-bold text-slate-900 text-center mb-16">Why local businesses trust us</h2>
@@ -430,38 +595,61 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Contact Section */}
+      {/* ── Contact Section ── */}
       <section id="contact" className="py-24 px-4 bg-white border-t border-border">
         <div className="max-w-5xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16">
           <div className="space-y-8">
             <div>
-              <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mb-4">Request your free preview</h2>
+              <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mb-4">
+                Book a Free 10-Minute Website Demo
+              </h2>
               <p className="text-lg text-slate-600">
                 Let us show you what a modern, call-generating website looks like for your business. No commitment required.
               </p>
             </div>
-            
-            <div className="space-y-4">
-              <div className="flex items-center gap-3 text-slate-700">
-                <div className="font-bold text-slate-900">Tai Zaken</div>
-              </div>
-              <div className="flex items-center gap-3 text-slate-700">
-                <a href="tel:7472526889" className="hover:text-primary transition-colors">(747) 252-6889</a>
-              </div>
-              <div className="flex items-center gap-3 text-slate-700">
-                <a href="mailto:elevatemedia.co.team@gmail.com" className="hover:text-primary transition-colors">elevatemedia.co.team@gmail.com</a>
-              </div>
-            </div>
 
-            <div className="pt-8 border-t border-slate-100">
-              <a 
-                href="https://wa.me/17472526889" 
-                target="_blank" 
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 text-primary font-semibold hover:text-primary/80 transition-colors"
+            <div className="space-y-4">
+              <p className="font-bold text-slate-900 text-lg">Tai Zaken — Elevate Media Co.</p>
+
+              <a
+                href="tel:7472526889"
+                className="flex items-center gap-3 px-5 py-3.5 bg-slate-50 hover:bg-slate-100 border border-slate-200 rounded-xl transition-colors group"
               >
-                <MessageCircle className="w-5 h-5" />
-                Or chat with us on WhatsApp →
+                <div className="w-10 h-10 bg-primary/10 rounded-full flex items-center justify-center shrink-0">
+                  <Phone className="w-5 h-5 text-primary" />
+                </div>
+                <div>
+                  <div className="text-xs text-slate-400 font-medium">Call or Text</div>
+                  <div className="font-bold text-slate-900 group-hover:text-primary transition-colors">(747) 252-6889</div>
+                </div>
+              </a>
+
+              <a
+                href="mailto:elevatemedia.co.team@gmail.com"
+                className="flex items-center gap-3 px-5 py-3.5 bg-slate-50 hover:bg-slate-100 border border-slate-200 rounded-xl transition-colors group"
+              >
+                <div className="w-10 h-10 bg-primary/10 rounded-full flex items-center justify-center shrink-0">
+                  <Mail className="w-5 h-5 text-primary" />
+                </div>
+                <div>
+                  <div className="text-xs text-slate-400 font-medium">Email</div>
+                  <div className="font-bold text-slate-900 group-hover:text-primary transition-colors text-sm">elevatemedia.co.team@gmail.com</div>
+                </div>
+              </a>
+
+              <a
+                href="https://wa.me/17472526889"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-3 px-5 py-3.5 bg-green-50 hover:bg-green-100 border border-green-200 rounded-xl transition-colors group"
+              >
+                <div className="w-10 h-10 bg-green-100 rounded-full flex items-center justify-center shrink-0">
+                  <MessageCircle className="w-5 h-5 text-green-600" />
+                </div>
+                <div>
+                  <div className="text-xs text-green-600 font-medium">Chat on</div>
+                  <div className="font-bold text-green-700 group-hover:text-green-800 transition-colors">WhatsApp →</div>
+                </div>
               </a>
             </div>
           </div>
