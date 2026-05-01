@@ -91,7 +91,7 @@ export default function Home() {
             <span className="hidden sm:inline">·</span>
             <span>Free preview in 24–48 hrs</span>
             <span className="hidden sm:inline">·</span>
-            <span>Fast turnaround</span>
+            <span>$40/month maintenance after launch</span>
           </motion.div>
         </div>
       </section>
@@ -116,7 +116,7 @@ export default function Home() {
             </h2>
 
             <p className="text-slate-500 text-lg md:text-xl max-w-2xl mx-auto leading-relaxed">
-              No upfront cost. No contract. No risk. We design your full site, show it to you, and you only pay if you're happy with what you see.
+              No upfront cost. No contract. No risk. We design your full site, show it to you, and you only pay if you're happy with what you see. After that, we manage everything for just <span className="font-bold text-slate-700">$40/month</span>.
             </p>
 
             <div className="flex flex-col sm:flex-row items-center justify-center gap-6 pt-2">
@@ -415,8 +415,8 @@ export default function Home() {
               },
               {
                 step: "4",
-                title: "If you like it, you pay once",
-                desc: "Love what you see? Pay once and it's yours. If not, you walk away with no charge. Simple as that.",
+                title: "Pay once, then $40/month",
+                desc: "Love what you see? Pay the one-time fee and it's yours. Then I manage everything — hosting, updates, and maintenance — for just $40/month.",
                 icon: <Star className="w-6 h-6 text-primary" />,
               },
             ].map((item, i) => (
@@ -491,7 +491,16 @@ export default function Home() {
             <div className="my-6 flex flex-col items-center gap-1">
               <span className="text-2xl font-semibold text-slate-400 line-through">$950</span>
               <span className="text-5xl font-extrabold text-slate-900">$350</span>
-              <span className="text-sm font-semibold text-red-500 mt-1">Offer expires May 31st, 2026</span>
+              <span className="text-sm text-slate-500 mt-1">one-time setup</span>
+              <span className="text-sm font-semibold text-red-500 mt-0.5">Offer expires May 31st, 2026</span>
+            </div>
+
+            <div className="bg-primary/5 border border-primary/20 rounded-xl px-5 py-4 mb-6 flex items-center justify-between">
+              <div>
+                <div className="text-xs font-semibold text-primary uppercase tracking-wide mb-0.5">Then after launch</div>
+                <div className="text-slate-700 font-medium text-sm">Hosting, updates &amp; management</div>
+              </div>
+              <div className="text-2xl font-extrabold text-slate-900">$40<span className="text-base font-semibold text-slate-500">/mo</span></div>
             </div>
 
             <ul className="space-y-4 text-left mb-8">
@@ -634,7 +643,7 @@ export default function Home() {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {[
               { icon: <Phone className="w-5 h-5 text-primary" />, title: "Built to get more calls", desc: "Every design decision is made to turn a visitor into a phone call. Clear buttons, fast load times, easy contact." },
-              { icon: <Wrench className="w-5 h-5 text-primary" />, title: "Simple monthly maintenance", desc: "We handle the hosting, security, and updates every month so you never have to think about it." },
+              { icon: <Wrench className="w-5 h-5 text-primary" />, title: "Just $40/month after launch", desc: "We handle the hosting, security, and updates every month for a flat $40/month — so you never have to think about it." },
               { icon: <MessageCircle className="w-5 h-5 text-primary" />, title: "No confusing tech", desc: "We speak plain English, not developer jargon. You tell us what you need — we make it happen." },
               { icon: <Clock className="w-5 h-5 text-primary" />, title: "Fast turnaround", desc: "Get your new site live in days, not months. We move quickly and don't drag things out." },
               { icon: <Globe className="w-5 h-5 text-primary" />, title: "Designed for local services", desc: "We know what your customers search for when they need a pro — and we build around that." },
