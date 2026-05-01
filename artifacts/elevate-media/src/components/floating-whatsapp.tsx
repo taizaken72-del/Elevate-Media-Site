@@ -1,17 +1,15 @@
-import { MessageCircle } from "lucide-react";
+import { Phone } from "lucide-react";
 
 export default function FloatingWhatsapp() {
   return (
     <a
-      href="https://wa.me/17472526889"
-      target="_blank"
-      rel="noopener noreferrer"
-      className="fixed bottom-6 right-6 z-50 flex items-center justify-center gap-2 bg-[#25D366] hover:bg-[#20bd5a] text-white py-3 px-5 rounded-full shadow-xl transition-transform hover:scale-105 active:scale-95 group"
-      aria-label="Chat on WhatsApp"
+      href="tel:7472526889"
+      className="fixed bottom-6 right-6 z-50 flex items-center justify-center gap-2 bg-blue-600 hover:bg-blue-500 text-white py-3 px-5 rounded-full shadow-xl transition-transform hover:scale-105 active:scale-95 group"
+      aria-label="Call or Text"
     >
-      <MessageCircle className="w-6 h-6 fill-current" />
+      <Phone className="w-5 h-5" />
       <span className="font-semibold hidden sm:block group-hover:block transition-all">
-        Chat on WhatsApp
+        Call or Text
       </span>
     </a>
   );

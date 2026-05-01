@@ -45,10 +45,10 @@ export default function Home() {
             className="font-extrabold tracking-tight leading-[1.05] mb-8"
           >
             <span className="block text-5xl md:text-7xl lg:text-8xl text-white">
-              Websites That Get Local Service Businesses
+              Websites That Get Local
             </span>
             <span className="block text-5xl md:text-7xl lg:text-8xl text-blue-400">
-              More Calls and Jobs
+              Businesses More Calls
             </span>
           </motion.h1>
 
@@ -56,28 +56,28 @@ export default function Home() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.3 }}
-            className="text-lg md:text-xl text-slate-200 max-w-3xl mx-auto leading-relaxed mb-10"
+            className="text-lg md:text-xl text-slate-300 max-w-2xl mx-auto leading-relaxed mb-10"
           >
-            Built specifically for plumbers, landscapers, cleaning services, and local businesses that want more customers.
+            Built for plumbers, landscapers, and service businesses that want more customers.
           </motion.p>
 
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.4 }}
-            className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-10"
+            className="flex flex-col items-center gap-4 mb-8"
           >
             <button
               onClick={scrollToContact}
-              className="w-full sm:w-auto px-9 py-4 bg-blue-600 hover:bg-blue-500 text-white font-bold rounded-lg shadow-xl shadow-blue-900/50 transition-all active:scale-95 text-lg"
+              className="w-full sm:w-auto px-10 py-5 bg-blue-600 hover:bg-blue-500 text-white font-bold rounded-xl shadow-2xl shadow-blue-900/60 transition-all active:scale-95 text-xl"
             >
               Book a Free 10-Minute Demo
             </button>
             <button
               onClick={scrollToPricing}
-              className="w-full sm:w-auto px-9 py-4 text-white font-semibold rounded-lg border border-white/25 hover:border-white/50 hover:bg-white/10 transition-all active:scale-95 text-lg"
+              className="text-slate-500 hover:text-slate-300 text-sm font-medium underline underline-offset-4 transition-colors"
             >
-              See Pricing
+              See pricing →
             </button>
           </motion.div>
 
@@ -85,13 +85,13 @@ export default function Home() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 0.8, delay: 0.6 }}
-            className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-slate-400 text-sm"
+            className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-slate-500 text-sm"
           >
-            <span>No commitment required</span>
+            <span>✓ Built for 10+ local service businesses</span>
             <span className="hidden sm:inline">·</span>
-            <span>Free preview in 24–48 hrs</span>
+            <span>✓ Free preview in 24–48 hrs</span>
             <span className="hidden sm:inline">·</span>
-            <span>$40/month maintenance after launch</span>
+            <span>✓ No upfront payment</span>
           </motion.div>
         </div>
       </section>
@@ -272,37 +272,37 @@ export default function Home() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
             {[
               {
-                title: "Plumbing Website",
-                niche: "Plumbing",
-                desc: "A clean, trustworthy website built to turn visitors into calls — with service pages, Google Maps, and a click-to-call button.",
-                color: "bg-blue-50",
-                iconBg: "bg-blue-100",
-                icon: <Wrench className="w-8 h-8 text-blue-600" />,
-                href: "/demo/plumbing",
+                label: "Plumbing Website Demo",
+                tagline: "Designed to increase calls and bookings",
                 badge: "Demo",
                 badgeColor: "bg-blue-500",
+                href: "/demo/plumbing",
+                accentFrom: "#1e3a8a",
+                accentTo: "#1d4ed8",
+                icon: <Wrench className="w-10 h-10 text-white/80" />,
+                lines: ["Emergency Plumbing Services", "Available 24/7 · Serving LA County", "📞 Get a Free Quote"],
               },
               {
-                title: "Pressure Washing Website",
-                niche: "Pressure Washing",
-                desc: "A bold, professional site that shows off the results — with before/after photos, service areas, and instant quote requests.",
-                color: "bg-cyan-50",
-                iconBg: "bg-cyan-100",
-                icon: <Droplets className="w-8 h-8 text-cyan-600" />,
-                href: "https://shinebroscr.info",
+                label: "Pressure Washing Website Demo",
+                tagline: "Designed to increase calls and bookings",
                 badge: "Live Site",
                 badgeColor: "bg-green-500",
+                href: "https://shinebroscr.info",
+                accentFrom: "#0c4a6e",
+                accentTo: "#0284c7",
+                icon: <Droplets className="w-10 h-10 text-white/80" />,
+                lines: ["Professional Pressure Washing", "Residential & Commercial", "📞 Book Your Service Today"],
               },
               {
-                title: "Landscaping Website",
-                niche: "Landscaping",
-                desc: "A fresh, visual website showcasing lawn care and landscaping services — with a gallery, service list, and easy contact options.",
-                color: "bg-green-50",
-                iconBg: "bg-green-100",
-                icon: <Leaf className="w-8 h-8 text-green-600" />,
-                href: null,
+                label: "Landscaping Website Demo",
+                tagline: "Designed to increase calls and bookings",
                 badge: "Coming Soon",
                 badgeColor: "bg-slate-400",
+                href: null,
+                accentFrom: "#14532d",
+                accentTo: "#16a34a",
+                icon: <Leaf className="w-10 h-10 text-white/80" />,
+                lines: ["Premium Lawn & Landscaping", "Free Estimates · Licensed & Insured", "📞 Call for a Quote"],
               },
             ].map((item, i) => (
               <motion.div
@@ -311,22 +311,43 @@ export default function Home() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: i * 0.1 }}
-                className="bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-lg transition-all duration-300"
+                className="bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-md hover:shadow-xl transition-all duration-300 group"
               >
-                <div className={`relative ${item.color} h-48 flex items-center justify-center`}>
-                  <div className={`w-20 h-20 ${item.iconBg} rounded-2xl flex items-center justify-center`}>
-                    {item.icon}
+                {/* Browser chrome bar */}
+                <div className="bg-slate-100 border-b border-slate-200 px-4 py-2.5 flex items-center gap-2">
+                  <div className="flex gap-1.5">
+                    <div className="w-3 h-3 rounded-full bg-red-400" />
+                    <div className="w-3 h-3 rounded-full bg-yellow-400" />
+                    <div className="w-3 h-3 rounded-full bg-green-400" />
                   </div>
-                  <div className="absolute top-4 left-4">
+                  <div className="flex-1 bg-white rounded-md px-3 py-1 text-xs text-slate-400 font-mono truncate ml-2">
+                    {item.href && item.href.startsWith("http") ? item.href.replace("https://","") : "yourwebsite.com"}
+                  </div>
+                </div>
+                {/* Website mock preview */}
+                <div
+                  className="relative h-52 flex flex-col items-center justify-center gap-3 px-6 text-center"
+                  style={{ background: `linear-gradient(135deg, ${item.accentFrom} 0%, ${item.accentTo} 100%)` }}
+                >
+                  <div className="opacity-60 mb-1">{item.icon}</div>
+                  {item.lines.map((line, j) => (
+                    <div
+                      key={j}
+                      className={`${j === 0 ? "text-white font-bold text-lg" : j === 1 ? "text-white/70 text-xs" : "bg-white/20 text-white text-xs font-semibold px-3 py-1 rounded-full mt-1"}`}
+                    >
+                      {line}
+                    </div>
+                  ))}
+                  <div className="absolute top-3 left-3">
                     <span className={`${item.badgeColor} text-white text-xs font-bold px-3 py-1 rounded-full`}>
                       {item.badge}
                     </span>
                   </div>
                 </div>
+                {/* Card body */}
                 <div className="p-6">
-                  <h3 className="text-xl font-bold text-slate-900 mb-1">{item.title}</h3>
-                  <p className="text-primary text-sm font-medium mb-3">{item.niche}</p>
-                  <p className="text-slate-500 text-sm leading-relaxed mb-5">{item.desc}</p>
+                  <h3 className="text-lg font-bold text-slate-900 mb-1">{item.label}</h3>
+                  <p className="text-slate-400 text-sm mb-5">{item.tagline}</p>
                   {item.href ? (
                     <a
                       href={item.href}
@@ -338,7 +359,7 @@ export default function Home() {
                     </a>
                   ) : (
                     <span className="inline-flex items-center gap-2 px-5 py-2.5 bg-slate-100 text-slate-400 font-semibold rounded-lg text-sm cursor-not-allowed">
-                      View Demo
+                      Coming Soon
                     </span>
                   )}
                 </div>
